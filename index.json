@@ -2032,75 +2032,6 @@
       ]
     },
     {
-      "name": "HentaiEnvy",
-      "packageName": "eu.kanade.tachiyomi.extension.all.hentaienvy",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.hentaienvy-v1.4.9.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.hentaienvy.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 9,
-      "versionName": "1.4.9",
-      "sources": [
-        {
-          "id": "8073115021554725655",
-          "name": "HentaiEnvy",
-          "language": "en",
-          "homeUrl": "https://hentaienvy.com",
-          "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
-        },
-        {
-          "id": "7983253093172640758",
-          "name": "HentaiEnvy",
-          "language": "ja",
-          "homeUrl": "https://hentaienvy.com",
-          "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
-        },
-        {
-          "id": "351350516671223209",
-          "name": "HentaiEnvy",
-          "language": "es",
-          "homeUrl": "https://hentaienvy.com",
-          "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
-        },
-        {
-          "id": "1191404418837235865",
-          "name": "HentaiEnvy",
-          "language": "fr",
-          "homeUrl": "https://hentaienvy.com",
-          "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
-        },
-        {
-          "id": "2611030308394588473",
-          "name": "HentaiEnvy",
-          "language": "ko",
-          "homeUrl": "https://hentaienvy.com",
-          "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
-        },
-        {
-          "id": "2455783957781415791",
-          "name": "HentaiEnvy",
-          "language": "de",
-          "homeUrl": "https://hentaienvy.com",
-          "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
-        },
-        {
-          "id": "6651113074608915226",
-          "name": "HentaiEnvy",
-          "language": "ru",
-          "homeUrl": "https://hentaienvy.com",
-          "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
-        },
-        {
-          "id": "918989295758523524",
-          "name": "HentaiEnvy",
-          "language": "all",
-          "homeUrl": "https://hentaienvy.com",
-          "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
-        }
-      ]
-    },
-    {
       "name": "HentaiEra",
       "packageName": "eu.kanade.tachiyomi.extension.all.hentaiera",
       "resources": {
@@ -18243,12 +18174,12 @@
       "name": "CrotPedia",
       "packageName": "eu.kanade.tachiyomi.extension.id.crotpedia",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.crotpedia-v1.4.2.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.crotpedia-v1.4.3.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.crotpedia.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 2,
-      "versionName": "1.4.2",
+      "versionCode": 3,
+      "versionName": "1.4.3",
       "sources": [
         {
           "id": "4023890583976163058",
@@ -18870,12 +18801,12 @@
       "name": "Maid - Manga",
       "packageName": "eu.kanade.tachiyomi.extension.id.maidmanga",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.maidmanga-v1.4.12.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.maidmanga-v1.4.13.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.maidmanga.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 12,
-      "versionName": "1.4.12",
+      "versionCode": 13,
+      "versionName": "1.4.13",
       "sources": [
         {
           "id": "5716614438725518956",
@@ -19438,12 +19369,12 @@
       "name": "ShiroDoujin",
       "packageName": "eu.kanade.tachiyomi.extension.id.shirodoujin",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.shirodoujin-v1.4.3.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.shirodoujin-v1.4.4.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.shirodoujin.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 3,
-      "versionName": "1.4.3",
+      "versionCode": 4,
+      "versionName": "1.4.4",
       "sources": [
         {
           "id": "8468586261171749665",
