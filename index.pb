@@ -57,8 +57,7 @@ qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.danbooru-v1.4.3.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.danbooru.png"1.4(21.4.3:7Îş…ÿÅú©ÀiDanbooruall"https://danbooru.donmai.us0*ƒ
 
 DeviantArt,eu.kanade.tachiyomi.extension.all.deviantartü
-uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.deviantart-v1.4.10.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.deviantart.png"1.4(
-21.4.10:9Î‹ÓÌ¿‹–©H
+uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.deviantart-v1.4.11.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.deviantart.png"1.4(21.4.11:9Î‹ÓÌ¿‹–©H
 DeviantArtall"https://www.deviantart.com0*ì
 Dragon Ball Multiverse6eu.kanade.tachiyomi.extension.all.dragonballmultiverse
 ~https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.dragonballmultiverse-v1.4.8.apkŒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.dragonballmultiverse.png"1.4(21.4.8:Mºú›±Ø¢Ğ QDragon Ball Multiverseen"%https://www.dragonball-multiverse.com:M±íÿ×†ÉïnDragon Ball Multiversefr"%https://www.dragonball-multiverse.com:MÄÁö×š°›Dragon Ball Multiverseja"%https://www.dragonball-multiverse.com:MÁ¡Œâ­—†DDragon Ball Multiversezh"%https://www.dragonball-multiverse.com:M¾Á´‘“ƒûˆ&Dragon Ball Multiversees"%https://www.dragonball-multiverse.com:MÆ­„ÔÍçàÁpDragon Ball Multiverseit"%https://www.dragonball-multiverse.com:Mˆ‘ÔÑ¼Ü˜¿LDragon Ball Multiversept"%https://www.dragonball-multiverse.com:M‰™ÕßÌ›ã‘iDragon Ball Multiversede"%https://www.dragonball-multiverse.com:Màì™İÈŞí–tDragon Ball Multiversepl"%https://www.dragonball-multiverse.com:MôŠùá§·Â¾EDragon Ball Multiversenl"%https://www.dragonball-multiverse.com:TôËÓ¢öï¼MDragon Ball Multiverse Parodyfr"%https://www.dragonball-multiverse.com:MÂóİ“¼ÑóügDragon Ball Multiversetr"%https://www.dragonball-multiverse.com:Pğ¨¯Ö—§ßºDragon Ball Multiversept-BR"%https://www.dragonball-multiverse.com:M¡Ÿ½œ¤Ğ¥Dragon Ball Multiversehu"%https://www.dragonball-multiverse.com:MÉÖŞë»ş£ADragon Ball Multiversega"%https://www.dragonball-multiverse.com:M´ú±¨çìzDragon Ball Multiverseca"%https://www.dragonball-multiverse.com:MÉüĞ‹â•¯Ğ_Dragon Ball Multiverseno"%https://www.dragonball-multiverse.com:M–ªÜçì¦½ŸnDragon Ball Multiverseru"%https://www.dragonball-multiverse.com:M‰äŒå²ÚŞ®$Dragon Ball Multiversero"%https://www.dragonball-multiverse.com:MÙû³ÚŠşïİRDragon Ball Multiverseeu"%https://www.dragonball-multiverse.com:M¦ß€Ï©òŸODragon Ball Multiverselt"%https://www.dragonball-multiverse.com:MíêØ©‹ÙÖÌ|Dragon Ball Multiversehr"%https://www.dragonball-multiverse.com:Mù§ ©ÁôŸDragon Ball Multiverseko"%https://www.dragonball-multiverse.com:M”ùÙìÙ´¥¯+Dragon Ball Multiversefi"%https://www.dragonball-multiverse.com:MáÜåÒî’ìšGDragon Ball Multiversehe"%https://www.dragonball-multiverse.com:MøúÆ®·Š CDragon Ball Multiversebg"%https://www.dragonball-multiverse.com:M‡Éí¦©­—ŠDragon Ball Multiversesv"%https://www.dragonball-multiverse.com:M®ÅÁŸÈëØ÷Dragon Ball Multiverseel"%https://www.dragonball-multiverse.com:Q‚Ø” ¦»¡×9Dragon Ball Multiversees-419"%https://www.dragonball-multiverse.com:M€Ô¡öÂí¤ü3Dragon Ball Multiversear"%https://www.dragonball-multiverse.com:N†û»ˆ´ò“Ó,Dragon Ball Multiversefil"%https://www.dragonball-multiverse.com:M¹Âµö˜«’ø8Dragon Ball Multiversela"%https://www.dragonball-multiverse.com:M„óßÏ‹õÔ+Dragon Ball Multiverseda"%https://www.dragonball-multiverse.com:M¹ÓäçŒ‹éÅvDragon Ball Multiverseco"%https://www.dragonball-multiverse.com:MßóÃ³ş·Ş¬Dragon Ball Multiversebr"%https://www.dragonball-multiverse.com:Nş“…Ì€¯öÚ^Dragon Ball Multiversevec"%https://www.dragonball-multiverse.com:N§ÌĞÆ¢Š‡zDragon Ball Multiverselmo"%https://www.dragonball-multiverse.com*Ø
@@ -68,11 +67,11 @@ nhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.ehentai-v1.4.27.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.ehentai.png"1.4(21.4.27:0ÛÖ‡Áª‘ÍµpE-Hentaija"https://e-hentai.org0:/µ„ØËÒ¼eE-Hentaien"https://e-hentai.org0:0Ÿ›¹ãÊö@E-Hentaizh"https://e-hentai.org0:0ìõ”ğ“¾„E-Hentainl"https://e-hentai.org0:0É¢¢¤Ì†êñ6E-Hentaifr"https://e-hentai.org0:0£Í˜âì°¬<E-Hentaide"https://e-hentai.org0:0™®’«ÕüšŞ
 E-Hentaihu"https://e-hentai.org0:0Ş™£·èãöOE-Hentaiit"https://e-hentai.org0:0°¨‡Ş®ûé¹E-Hentaiko"https://e-hentai.org0:0ØªıãÙ“»ñTE-Hentaipl"https://e-hentai.org0:3õÏì‚ïÀŸcE-Hentaipt-BR"https://e-hentai.org0:0öÿè˜ã»¡‘E-Hentairu"https://e-hentai.org0:0Õ¦åªÆ–Ï‹*E-Hentaies"https://e-hentai.org0:0äª—‘ÿRE-Hentaith"https://e-hentai.org0:0ôöòœè¤¤TE-Hentaivi"https://e-hentai.org0:2ğÉ©ıòÅ©¨LE-Hentainone"https://e-hentai.org0:3Ÿì˜¼Ã××›UE-Hentaiother"https://e-hentai.org0*ƒ
 Elite Babes,eu.kanade.tachiyomi.extension.all.elitebabesû
-thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.elitebabes-v1.4.3.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.elitebabes.png"1.4(21.4.3::»ó•—Äãòú^Elite Babesall"https://www.elitebabes.com0*ş
+thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.elitebabes-v1.4.4.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.elitebabes.png"1.4(21.4.4::»ó•—Äãòú^Elite Babesall"https://www.elitebabes.com0*ş
 Everia.club,eu.kanade.tachiyomi.extension.all.everiaclubü
 uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.everiaclub-v1.4.12.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.everiaclub.png"1.4(21.4.12:3°—®‰Õ®§ëjEveria.cluball"https://everia.club0*
 Femjoy Hunter.eu.kanade.tachiyomi.extension.all.femjoyhunterÿ
-vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.femjoyhunter-v1.4.3.apk„https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.femjoyhunter.png"1.4(21.4.3:>Ñ‘‹ÑÏÃñ¼Femjoy Hunterall"https://www.femjoyhunter.com0*ñ
+vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.femjoyhunter-v1.4.4.apk„https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.femjoyhunter.png"1.4(21.4.4:>Ñ‘‹ÑÏÃñ¼Femjoy Hunterall"https://www.femjoyhunter.com0*ñ
 FoamGirl*eu.kanade.tachiyomi.extension.all.foamgirl÷
 rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.foamgirl-v1.4.5.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.foamgirl.png"1.4(21.4.5:1¼¨ìÃì¼¸ÂQFoamGirlall"https://foamgirl.net0*±
 FoolSlide Customizable7eu.kanade.tachiyomi.extension.all.foolslidecustomizable‘
@@ -81,7 +80,7 @@ rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.fourkhd-v1.4.2.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.fourkhd.png"1.4(21.4.2:-ÉÏ‘÷ˆ†£Z4KHDall"https://www.4khd.com0*ı
 
 FTV Hunter+eu.kanade.tachiyomi.extension.all.ftvhunterù
-shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.ftvhunter-v1.4.3.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.ftvhunter.png"1.4(21.4.3:8ÖŒ‰Òô¶Ò!
+shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.ftvhunter-v1.4.4.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.ftvhunter.png"1.4(21.4.4:8ÖŒ‰Òô¶Ò!
 FTV Hunterall"https://www.ftvhunter.com0*Ğ
 GlobalComix-eu.kanade.tachiyomi.extension.all.globalcomixı
 uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.globalcomix-v1.4.4.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.globalcomix.png"1.4(21.4.4:6¿¼ï ê»ÀÊ.GlobalComixsq"https://globalcomix.com0:6àøÖÅî¼¥¾GlobalComixar"https://globalcomix.com0:6áÓÅüö÷˜^GlobalComixbg"https://globalcomix.com0:6¿ËôŸû÷¦GlobalComixbn"https://globalcomix.com0:9´šßñªÕÆ”_GlobalComixpt-BR"https://globalcomix.com0:;Ï©©ÁÌŞˆŸcGlobalComixzh-Hans"https://globalcomix.com0:6âÍêÓÕØÚ?GlobalComixcs"https://globalcomix.com0:6·Ìş¿î¯Û¸rGlobalComixde"https://globalcomix.com0:6¿Âî¢¾®Õ‡FGlobalComixda"https://globalcomix.com0:6¤€÷Ò‰«ÚÚEGlobalComixel"https://globalcomix.com0:6ª²åĞ•—ıĞGlobalComixen"https://globalcomix.com0:6åèíë·»©ıCGlobalComixes"https://globalcomix.com0:6™ÂÙ¡«±áó*GlobalComixfa"https://globalcomix.com0:6ïéè °ãÙŒsGlobalComixfi"https://globalcomix.com0:7ö‹…Õ¤¤êcGlobalComixfil"https://globalcomix.com0:6Şƒè§ˆØú¼GlobalComixfr"https://globalcomix.com0:6Ã„ƒš‘õÍÚlGlobalComixhi"https://globalcomix.com0:6†Å©ŞÌî¯çGlobalComixhu"https://globalcomix.com0:6ş¨€’„ı•³PGlobalComixid"https://globalcomix.com0:6ÊØ…×Ñ¥¹	GlobalComixit"https://globalcomix.com0:6ó´ê²İìâõDGlobalComixhe"https://globalcomix.com0:6ŸÉğ§²ÙÌÛHGlobalComixja"https://globalcomix.com0:6Í²¥˜©û§¤bGlobalComixko"https://globalcomix.com0:6ß“áæ‰ü«òGlobalComixlv"https://globalcomix.com0:6øù±¬¯ÛÓ‘8GlobalComixms"https://globalcomix.com0:6öæì‡ÀÊì—xGlobalComixnl"https://globalcomix.com0:6¸şš¦ÛÙ–³GlobalComixno"https://globalcomix.com0:6€½Œ´í¸´}GlobalComixpl"https://globalcomix.com0:6üÃÙÓ£¾ÈGlobalComixpt"https://globalcomix.com0:6ıÃï÷›×¦‡GlobalComixro"https://globalcomix.com0:6ØûÄìÑ¬ÕÀwGlobalComixru"https://globalcomix.com0:6¥¯å¬©à±²2GlobalComixsv"https://globalcomix.com0:6¼¥Ä»Í¾¿Ş-GlobalComixsk"https://globalcomix.com0:6Û´Ÿ¬ºÙéGlobalComixsl"https://globalcomix.com0:6êÂÒëş¦¾÷LGlobalComixta"https://globalcomix.com0:6£Ô¿’’ğ˜mGlobalComixth"https://globalcomix.com0:6ß ç§âÑôÓ$GlobalComixtr"https://globalcomix.com0:6ö¤´êÀıÜÄGlobalComixuk"https://globalcomix.com0:6ô„›Ù×‰ÄGlobalComixur"https://globalcomix.com0:6Íö´à¯İü`GlobalComixvi"https://globalcomix.com0:;çŸïˆª•Õò/GlobalComixzh-Hant"https://globalcomix.com0*‚
@@ -143,9 +142,10 @@ thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 }https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.hentaitorrentimages-v1.4.3.apk‹https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.hentaitorrentimages.png"1.4(21.4.3:JÈÌ ª»ÅáàHentai Torrent (Images)all"https://www.hentaitorrents.com0*å
 	HentaiZap+eu.kanade.tachiyomi.extension.all.hentaizapú
 thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.hentaizap-v1.4.10.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.hentaizap.png"1.4(
-21.4.10:2âã¥õ¬´*	HentaiZapen"https://hentaizap.com0:2ó³ğµğïÙıZ	HentaiZapja"https://hentaizap.com0:2·­„´ªüB	HentaiZapes"https://hentaizap.com0:2³‘çñçßõÊm	HentaiZapfr"https://hentaizap.com0:2™ÒÆş½¬Æ	HentaiZapko"https://hentaizap.com0:2›Ï¯ø²Ôˆ³	HentaiZapde"https://hentaizap.com0:2¯åÚÙ˜¼ïä[	HentaiZapru"https://hentaizap.com0:3Ğ†™Şşˆğ	HentaiZapall"https://hentaizap.com0*„
-HNI-Scantrad-eu.kanade.tachiyomi.extension.all.hniscantradı
-uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.hniscantrad-v1.4.9.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.hniscantrad.png"1.4(	21.4.9:7ŸÈÀå÷²€EHNI-Scantradall"https://hni-scantrad.net*í
+21.4.10:2âã¥õ¬´*	HentaiZapen"https://hentaizap.com0:2ó³ğµğïÙıZ	HentaiZapja"https://hentaizap.com0:2·­„´ªüB	HentaiZapes"https://hentaizap.com0:2³‘çñçßõÊm	HentaiZapfr"https://hentaizap.com0:2™ÒÆş½¬Æ	HentaiZapko"https://hentaizap.com0:2›Ï¯ø²Ôˆ³	HentaiZapde"https://hentaizap.com0:2¯åÚÙ˜¼ïä[	HentaiZapru"https://hentaizap.com0:3Ğ†™Şşˆğ	HentaiZapall"https://hentaizap.com0*†
+HNI-Scantrad-eu.kanade.tachiyomi.extension.all.hniscantradş
+vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.hniscantrad-v1.4.10.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.hniscantrad.png"1.4(
+21.4.10:7ŸÈÀå÷²€EHNI-Scantradall"https://hni-scantrad.net*í
 HOLONOMETRIA.eu.kanade.tachiyomi.extension.all.holonometriaÿ
 vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.holonometria-v1.4.4.apk„https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.holonometria.png"1.4(21.4.4:3°èŒ¿ó™ûêyHOLONOMETRIAja"https://holoearth.com:3ıèÄïÖÇÄÂHOLONOMETRIAen"https://holoearth.com:3øÿÆ€ÎŸ’FHOLONOMETRIAid"https://holoearth.com*ı
 	Honeytoon+eu.kanade.tachiyomi.extension.all.honeytoonù
@@ -158,7 +158,7 @@ ohttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 ohttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.jjcos-v1.4.1.apk}https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.jjcos.png"1.4(21.4.1:+Ç÷ï™›–±ıOJJCOSall"https://jjcos.com0*ı
 
 Joymii Hub+eu.kanade.tachiyomi.extension.all.joymiihubù
-shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.joymiihub-v1.4.3.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.joymiihub.png"1.4(21.4.3:8«³õæ¿²¸ğt
+shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.joymiihub-v1.4.4.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.joymiihub.png"1.4(21.4.4:8«³õæ¿²¸ğt
 Joymii Huball"https://www.joymiihub.com0*ñ
 Junmeitu*eu.kanade.tachiyomi.extension.all.junmeitu÷
 rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.junmeitu-v1.4.7.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.junmeitu.png"1.4(21.4.7:1ì’‡­‹ÄÂAJunmeituall"https://meijuntu.com0*ú
@@ -280,7 +280,7 @@ ohttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 MayoTune*eu.kanade.tachiyomi.extension.all.mayotune÷
 rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.mayotune-v1.4.2.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.mayotune.png"1.4(21.4.2:.ßáÒœ’„ªÆMayoTuneen"https://mayochuu.xyz:.ú‚’±¯•›\MayoTuneja"https://mayochuu.xyz*
 Metart Hunter.eu.kanade.tachiyomi.extension.all.metarthunterÿ
-vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.metarthunter-v1.4.3.apk„https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.metarthunter.png"1.4(21.4.3:>›Ÿ“º¦¸–Á1Metart Hunterall"https://www.metarthunter.com0*¨
+vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.metarthunter-v1.4.4.apk„https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.metarthunter.png"1.4(21.4.4:>›Ÿ“º¦¸–Á1Metart Hunterall"https://www.metarthunter.com0*¨
 	Miau Scan*eu.kanade.tachiyomi.extension.all.miauscanø
 shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.miauscan-v1.4.39.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.miauscan.png"1.4('21.4.39:0Èş›×ÉŒˆ(	Miau Scanes"https://leemiau.com0:3¾ªıêèÛ‡]	Miau Scanpt-BR"https://leemiau.com0*ê
 MissKon)eu.kanade.tachiyomi.extension.all.misskonô
@@ -313,7 +313,7 @@ rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 Pixiv'eu.kanade.tachiyomi.extension.all.pixivñ
 phttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.pixiv-v1.4.12.apk}https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.pixiv.png"1.4(21.4.12:.Ş†¹†Å§óDPixiven"https://www.pixiv.net0:.Şıµ’Ã¿”ÏPixivja"https://www.pixiv.net0:.·óÇ›Şà³`Pixivzh"https://www.pixiv.net0:1ºƒåÇšì¦kPixivzh-tw"https://www.pixiv.net0:.„º¨ÑGPixivko"https://www.pixiv.net0*”
 Playmate Hunter0eu.kanade.tachiyomi.extension.all.playmatehunterƒ
-xhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.playmatehunter-v1.4.3.apk†https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.playmatehunter.png"1.4(21.4.3:;Å±êÙÒÍ‚Playmate Hunterall"https://pmatehunter.com0*ª
+xhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.playmatehunter-v1.4.4.apk†https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.playmatehunter.png"1.4(21.4.4:;Å±êÙÒÍ‚Playmate Hunterall"https://pmatehunter.com0*ª
 PornPics*eu.kanade.tachiyomi.extension.all.pornpics÷
 rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.pornpics-v1.4.3.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.pornpics.png"1.4(21.4.3:4àÈ·úËê PornPicsen"https://www.pornpics.com0:4’Â¯ç¯ÆíbPornPicszh"https://www.pornpics.com0*„
 Project Suki-eu.kanade.tachiyomi.extension.all.projectsukiı
@@ -354,11 +354,11 @@ whttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 Webtoons.com*eu.kanade.tachiyomi.extension.all.webtoonsø
 shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.webtoons-v1.4.55.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.webtoons.png"1.4(721.4.55:6Ø±üìõÙÈ€#Webtoons.comen"https://www.webtoons.com:6Ê®Å®áîº¶yWebtoons.comid"https://www.webtoons.com:6çÑìÏ”æœ.Webtoons.comth"https://www.webtoons.com:6‡½ÒˆãçÔŸxWebtoons.comes"https://www.webtoons.com:6äûÒ©–ÍˆÂrWebtoons.comfr"https://www.webtoons.com:;˜ÖÓ—†‹ş‰)Webtoons.comzh-Hant"https://www.webtoons.com:6£ƒ‰¶±¯ÑWebtoons.comde"https://www.webtoons.com*ƒ
 XArt Hunter,eu.kanade.tachiyomi.extension.all.xarthunterû
-thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.xarthunter-v1.4.3.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.xarthunter.png"1.4(21.4.3::ÈÑŸ»æ®†gXArt Hunterall"https://www.xarthunter.com0*‰
+thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.xarthunter-v1.4.4.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.xarthunter.png"1.4(21.4.4::ÈÑŸ»æ®†gXArt Hunterall"https://www.xarthunter.com0*‰
 Xasiat Albums.eu.kanade.tachiyomi.extension.all.xasiatalbumsÿ
 vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.xasiatalbums-v1.4.3.apk„https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.xasiatalbums.png"1.4(21.4.3:8ªó¨¹ğé¡àcXAsiat Albumsall"https://www.xasiat.com0*à
 XGMN&eu.kanade.tachiyomi.extension.all.xgmnî
-nhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.xgmn-v1.4.3.apk|https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.xgmn.png"1.4(21.4.3:1ççö½Ç¨ê'æ€§æ„Ÿç¾å¥³all"http://xgmn8.vip0*ê
+nhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.xgmn-v1.4.4.apk|https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.xgmn.png"1.4(21.4.4:1ççö½Ç¨ê'æ€§æ„Ÿç¾å¥³all"http://xgmn8.vip0*ê
 Xiutaku)eu.kanade.tachiyomi.extension.all.xiutakuô
 qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.xiutaku-v1.4.4.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.xiutaku.png"1.4(21.4.4:/ÚääƒÖ“¿ZXiutakuall"https://xiutaku.com0*ş
 xkcd&eu.kanade.tachiyomi.extension.all.xkcdï
@@ -396,7 +396,7 @@ qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 Azora&eu.kanade.tachiyomi.extension.ar.azoraï
 ohttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.azora-v1.4.71.apk|https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.azora.png"1.4(G21.4.71:+ã¿îÚ’¦Ğ¹"Azoraar"https://azorafly.com*†
 Comic Verse+eu.kanade.tachiyomi.extension.ar.comicverseú
-thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.comicverse-v1.4.16.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.comicverse.png"1.4(21.4.16:>çˆÙú¥“ôgComic Versear"!https://arcomixverse.blogspot.com*ˆ
+thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.comicverse-v1.4.17.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.comicverse.png"1.4(21.4.17:>çˆÙú¥“ôgComic Versear"!https://arcomixverse.blogspot.com*ˆ
 Despair Manga-eu.kanade.tachiyomi.extension.ar.despairmangaş
 vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.despairmanga-v1.4.33.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.despairmanga.png"1.4(!21.4.33:8û¢Çû×„å¦Despair Mangaar"https://despair-world.com*·
 Detective Conan Ar1eu.kanade.tachiyomi.extension.ar.detectiveconanar†
@@ -412,18 +412,18 @@ Goon Scans*eu.kanade.tachiyomi.extension.ar.goonscansø
 shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.goonscans-v1.4.33.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.goonscans.png"1.4(!21.4.33:3©Ò¡¹ùÛ¨(
 Goon Scansar"https://goonscans.org0*
 Hentai Slayer-eu.kanade.tachiyomi.extension.ar.hentaislayerı
-uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.hentaislayer-v1.4.7.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.hentaislayer.png"1.4(21.4.7:AÆªß––É™Ù‡Ù†ØªØ§ÙŠ Ø³Ù„Ø§ÙŠØ±ar"https://hentaislayer.net0*à
+uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.hentaislayer-v1.4.8.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.hentaislayer.png"1.4(21.4.8:AÆªß––É™Ù‡Ù†ØªØ§ÙŠ Ø³Ù„Ø§ÙŠØ±ar"https://hentaislayer.net0*à
 Hijala'eu.kanade.tachiyomi.extension.ar.hijalañ
 phttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.hijala-v1.4.35.apk}https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.hijala.png"1.4(#21.4.35:*‚öù·íØİHijalaar"https://hijala.com*ô
 	HizoManga*eu.kanade.tachiyomi.extension.ar.hizomangaø
 shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.hizomanga-v1.4.53.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.hizomanga.png"1.4(521.4.53:1©ûš†ƒìü9
 Hizo Mangaar"https://hizomanga.net*¥
 Loner Translations2eu.kanade.tachiyomi.extension.ar.lonertranslationsˆ
-{https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.lonertranslations-v1.4.13.apkˆhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.lonertranslations.png"1.4(21.4.13:A»ºÊÎù½Loner Translationsar"https://loner-tl.blogspot.com*ú
+{https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.lonertranslations-v1.4.14.apkˆhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.lonertranslations.png"1.4(21.4.14:A»ºÊÎù½Loner Translationsar"https://loner-tl.blogspot.com*ú
 3asq*eu.kanade.tachiyomi.extension.ar.manga3asqø
 shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.manga3asq-v1.4.55.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.manga3asq.png"1.4(721.4.55:<¼âî¢¤ù‘óÙ…Ø§Ù†Ø¬Ø§ Ø§Ù„Ø¹Ø§Ø´Ù‚ar"https://3asq.online*
 Manga Ai Land,eu.kanade.tachiyomi.extension.ar.mangaailandü
-uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.mangaailand-v1.4.13.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.mangaailand.png"1.4(21.4.13:Aªç¯„‹ìéÔbManga Ai Landar""https://manga-ai-land.blogspot.com*ò
+uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.mangaailand-v1.4.14.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.mangaailand.png"1.4(21.4.14:Aªç¯„‹ìéÔbManga Ai Landar""https://manga-ai-land.blogspot.com*ò
 MangaHub)eu.kanade.tachiyomi.extension.ar.mangahubõ
 rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.mangahub-v1.4.95.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.mangahub.png"1.4(_21.4.95:4¤Î–­ÍÂ‘MangaHubar"https://mangaxhentai.com0*ó
 Mangalek)eu.kanade.tachiyomi.extension.ar.mangalekõ
@@ -441,7 +441,7 @@ MangaSparkar"https://sparkmanga.net*û
 Manga Starz+eu.kanade.tachiyomi.extension.ar.mangastarzú
 thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.mangastarz-v1.4.62.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.mangastarz.png"1.4(>21.4.62:3Ã¹èôÊ»‰TManga Starzar"https://starzmanga.com*ó
 	MangaSwat*eu.kanade.tachiyomi.extension.ar.mangaswatø
-shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.mangaswat-v1.4.61.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.mangaswat.png"1.4(=21.4.61:0˜ºÁæĞïÉ¡j	MangaSwatar"https://meshmanga.com*ı
+shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.mangaswat-v1.4.62.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.mangaswat.png"1.4(>21.4.62:0˜ºÁæĞïÉ¡j	MangaSwatar"https://meshmanga.com*ı
 Manga Tales+eu.kanade.tachiyomi.extension.ar.mangatalesù
 shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.mangatales-v1.4.4.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.mangatales.png"1.4(21.4.4:7Õñº×¾ü€¶HManga Talesar"https://www.mangatales.com*ê
 MangaTek)eu.kanade.tachiyomi.extension.ar.mangatekô
@@ -449,11 +449,11 @@ qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 	MangaTime*eu.kanade.tachiyomi.extension.ar.mangatime÷
 rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.mangatime-v1.4.2.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.mangatime.png"1.4(21.4.2:0„»±±¯óş	MangaTimear"https://mangatime.org*î
 MangaTuk)eu.kanade.tachiyomi.extension.ar.mangatukõ
-rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.mangatuk-v1.4.52.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.mangatuk.png"1.4(421.4.52:0˜–äßáµ„®:MangaTukar"https://mangatuk.com0*î
+rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.mangatuk-v1.4.53.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.mangatuk.png"1.4(521.4.53:0˜–äßáµ„®:MangaTukar"https://mangatuk.com0*î
 Manhatic)eu.kanade.tachiyomi.extension.ar.manhaticõ
 rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.manhatic-v1.4.52.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.manhatic.png"1.4(421.4.52:0úº†‚¢²ÈManhaticar"https://manhatic.com0*õ
 Manhatok)eu.kanade.tachiyomi.extension.ar.manhatokõ
-rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.manhatok-v1.4.15.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.manhatok.png"1.4(21.4.15:7˜ºŸä§ëò¨
+rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.manhatok-v1.4.16.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.manhatok.png"1.4(21.4.16:7˜ºŸä§ëò¨
 Manhatokar"https://manhatok.blogspot.com* 
 Niji Translations1eu.kanade.tachiyomi.extension.ar.nijitranslations†
 zhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.nijitranslations-v1.4.54.apk‡https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.nijitranslations.png"1.4(621.4.54:@ÍÍ®¶–Niji Translationsar"https://niji-translations.com*ê
@@ -470,13 +470,13 @@ ohttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 	WaveTeamy*eu.kanade.tachiyomi.extension.ar.waveteamy÷
 rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.waveteamy-v1.4.2.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.waveteamy.png"1.4(21.4.2:0²Ş¹¼º»	WaveTeamyar"https://waveteamy.com*€
 XSano Manga+eu.kanade.tachiyomi.extension.ar.xsanomangaú
-thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.xsanomanga-v1.4.13.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.xsanomanga.png"1.4(21.4.13:8ŸıíÕæßŞĞUXSano Mangaar"https://www.xsano-manga.com*è
+thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.xsanomanga-v1.4.14.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.xsanomanga.png"1.4(21.4.14:8ŸıíÕæßŞĞUXSano Mangaar"https://www.xsano-manga.com*è
 Yokai&eu.kanade.tachiyomi.extension.ar.yokaiï
-ohttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.yokai-v1.4.15.apk|https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.yokai.png"1.4(21.4.15:6Õ”Ğ¸áú˜<Yokaiar"https://yokai-team.blogspot.com*ê
+ohttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.yokai-v1.4.16.apk|https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.yokai.png"1.4(21.4.16:6Õ”Ğ¸áú˜<Yokaiar"https://yokai-team.blogspot.com*ê
 Yona Bar(eu.kanade.tachiyomi.extension.ar.yonabaró
 qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.yonabar-v1.4.52.apk~https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.yonabar.png"1.4(421.4.52:/¶ø›ôµİ§¦oYona Barar"https://yonaber.com0*
 Yuri Moon Sub,eu.kanade.tachiyomi.extension.ar.yurimoonsubü
-uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.yurimoonsub-v1.4.15.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.yurimoonsub.png"1.4(21.4.15:A–í¼£…ÛlYuri Moon Subar" https://yurimoonsub.blogspot.com0*ü
+uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.yurimoonsub-v1.4.16.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.yurimoonsub.png"1.4(21.4.16:A–í¼£…ÛlYuri Moon Subar" https://yurimoonsub.blogspot.com0*ü
 
 Utsukushii+eu.kanade.tachiyomi.extension.bg.utsukushiiú
 thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-bg.utsukushii-v1.4.14.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.bg.utsukushii.png"1.4(21.4.14:5õº¾©“„Ï“=
@@ -521,7 +521,7 @@ Armageddonen"https://silentquill.net0*î
 rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.artlapsa-v1.4.25.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.artlapsa.png"1.4(21.4.25:/å¹Á½¶—È˜
 	Art Lapsaen"https://artlapsa.com*ş
 Vortex Scans+eu.kanade.tachiyomi.extension.en.arvenscansú
-thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.arvenscans-v1.4.61.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.arvenscans.png"1.4(=21.4.61:5¿û­™äëÚÂ#Vortex Scansen"https://vortexscans.org*ú
+thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.arvenscans-v1.4.62.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.arvenscans.png"1.4(>21.4.62:5¿û­™äëÚÂ#Vortex Scansen"https://vortexscans.org*ú
 
 Arya Scans*eu.kanade.tachiyomi.extension.en.aryascansø
 shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.aryascans-v1.4.53.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.aryascans.png"1.4(521.4.53:6Ë²üú¯Ëóâi
@@ -593,7 +593,7 @@ ohttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 Coolmic(eu.kanade.tachiyomi.extension.en.coolmicò
 phttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.coolmic-v1.4.1.apk~https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.coolmic.png"1.4(21.4.1:-¡¸©£î‚Í¡ICoolmicen"https://coolmic.me0*
 Cucumber Manga.eu.kanade.tachiyomi.extension.en.cucumbermanga€
-whttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.cucumbermanga-v1.4.52.apk„https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.cucumbermanga.png"1.4(421.4.52:;¢éôõÏçş5Cucumber Mangaen"https://cucumbermanga.com0*
+whttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.cucumbermanga-v1.4.53.apk„https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.cucumbermanga.png"1.4(521.4.53:;¢éôõÏçş5Cucumber Mangaen"https://cucumbermanga.com0*
 CulturedWorks.eu.kanade.tachiyomi.extension.en.culturedworks€
 whttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.culturedworks-v1.4.33.apk„https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.culturedworks.png"1.4(!21.4.33::´÷œÄ˜ä“CulturedWorksen"https://culturedworks.com0*
 Cutie Comics,eu.kanade.tachiyomi.extension.en.cutiecomicsû
@@ -637,9 +637,9 @@ shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 Elan School+eu.kanade.tachiyomi.extension.en.elanschoolù
 shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.elanschool-v1.4.1.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.elanschool.png"1.4(21.4.1:0°ñÈóéƒ”½UElan Schoolen"https://elan.school*è
 Elf Toon(eu.kanade.tachiyomi.extension.en.elftoonó
-qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.elftoon-v1.4.35.apk~https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.elftoon.png"1.4(#21.4.35:-£¯œ¤ò÷‰6Elf Toonen"https://elftoon.net*Ú
+qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.elftoon-v1.4.36.apk~https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.elftoon.png"1.4($21.4.36:-£¯œ¤ò÷‰6Elf Toonen"https://elftoon.net*Ú
 emaqi&eu.kanade.tachiyomi.extension.en.emaqiî
-nhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.emaqi-v1.4.1.apk|https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.emaqi.png"1.4(21.4.1:*²ÛìùŒ”Ğù.emaqien"https://emaqi.com0*÷
+nhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.emaqi-v1.4.2.apk|https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.emaqi.png"1.4(21.4.2:*²ÛìùŒ”Ğù.emaqien"https://emaqi.com0*÷
 
 Eris Scans*eu.kanade.tachiyomi.extension.en.erisscansø
 shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.erisscans-v1.4.20.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.erisscans.png"1.4(21.4.20:3ªÆÌ´ıàÄÿs
@@ -838,7 +838,7 @@ rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 Magus Manga+eu.kanade.tachiyomi.extension.en.magusmangaú
 thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.magusmanga-v1.4.70.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.magusmanga.png"1.4(F21.4.70:2íÔïÏÂ×ú‡Magus Mangaen"https://magustoon.org*Ä
 Mahouirexnohentaikarte7eu.kanade.tachiyomi.extension.en.mahouirexnohentaikarte“
-€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.mahouirexnohentaikarte-v1.4.52.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.mahouirexnohentaikarte.png"1.4(421.4.52:LşÍ¬­ØÌïÉMahouirexnohentaikarteen""https://mahouirexnohentaikarte.com0*ş
+€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.mahouirexnohentaikarte-v1.4.53.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.mahouirexnohentaikarte.png"1.4(521.4.53:LşÍ¬­ØÌïÉMahouirexnohentaikarteen""https://mahouirexnohentaikarte.com0*ş
 Manga18.Club,eu.kanade.tachiyomi.extension.en.manga18clubû
 thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.manga18club-v1.4.3.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.manga18club.png"1.4(21.4.3:4á¸‰ÓïÖÇØ/Manga18.Cluben"https://manga18.club0*
 Manga18Free,eu.kanade.tachiyomi.extension.en.manga18freeü
@@ -854,7 +854,7 @@ qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 	MangaBolt*eu.kanade.tachiyomi.extension.en.mangabolt÷
 rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.mangabolt-v1.4.2.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.mangabolt.png"1.4(21.4.2:0ôë‡å ‚™ü	MangaBolten"https://mangabolt.com*î
 MangaK+eu.kanade.tachiyomi.extension.en.mangabuddyú
-thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.mangabuddy-v1.4.30.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.mangabuddy.png"1.4(21.4.30:+íÿ„¾ÄÖÖEMangaKen"https://mangak.io0*ä
+thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.mangabuddy-v1.4.31.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.mangabuddy.png"1.4(21.4.31:+íÿ„¾ÄÖÖEMangaKen"https://mangak.io0*ä
 Mangack(eu.kanade.tachiyomi.extension.en.mangackò
 phttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.mangack-v1.4.2.apk~https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.mangack.png"1.4(21.4.2:,³ØÄÓô¿…dMangacken"https://mangack.com*÷
 
@@ -980,7 +980,7 @@ thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 ManhuaPlus (unoriginal).eu.kanade.tachiyomi.extension.en.manhuaplusorgÿ
 vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.manhuaplusorg-v1.4.5.apk„https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.manhuaplusorg.png"1.4(21.4.5:?«ö÷¿ŒŞ•·FManhuaPlus (Unoriginal)en"https://manhuaplus.org*õ
 	ManhuaTop*eu.kanade.tachiyomi.extension.en.manhuatopø
-shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.manhuatop-v1.4.53.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.manhuatop.png"1.4(521.4.53:2ÜªÀï¥…æµ	ManhuaTopen"https://manhuatop.org0*ì
+shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.manhuatop-v1.4.54.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.manhuatop.png"1.4(621.4.54:2ÜªÀï¥…æµ	ManhuaTopen"https://manhuatop.org0*ì
 ManhuaUS)eu.kanade.tachiyomi.extension.en.manhuausõ
 rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.manhuaus-v1.4.57.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.manhuaus.png"1.4(921.4.57:.ò»ÕÖî„Ì7ManhuaUSen"https://manhuaus.com*
 Manhua Zonghe-eu.kanade.tachiyomi.extension.en.manhuazongheş
@@ -996,11 +996,11 @@ vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 	ManhwaDen*eu.kanade.tachiyomi.extension.en.manhwadenø
 shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.manhwaden-v1.4.52.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.manhwaden.png"1.4(421.4.52:6†Ì¤Åïêş¼j	ManhwaDenen"https://www.manhwaden.com0*ó
 	ManhwaGet*eu.kanade.tachiyomi.extension.en.manhwagetø
-shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.manhwaget-v1.4.52.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.manhwaget.png"1.4(421.4.52:0Í¨ë²ÊÊ¾¬)	ManhwaGeten"https://manhwaget.com*ù
+shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.manhwaget-v1.4.52.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.manhwaget.png"1.4(421.4.52:0Í¨ë²ÊÊ¾¬)	ManhwaGeten"https://manhwaget.com*÷
 
 Manhwalike+eu.kanade.tachiyomi.extension.en.manhwalikeù
-shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.manhwalike-v1.4.3.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.manhwalike.png"1.4(21.4.3:4÷’‚¥¡ˆ–™0
-Manhwalikeen"https://manhwalike.com0*ó
+shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.manhwalike-v1.4.4.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.manhwalike.png"1.4(21.4.4:2÷’‚¥¡ˆ–™0
+Manhwalikeen"https://manhwato.com0*ó
 	ManhwaNex*eu.kanade.tachiyomi.extension.en.manhwanexø
 shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.manhwanex-v1.4.52.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.manhwanex.png"1.4(421.4.52:0İÛ†è”ö¤ì2	ManhwaNexen"https://manhwanex.com*’
 
@@ -1015,14 +1015,14 @@ thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.manhwatop-v1.4.54.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.manhwatop.png"1.4(621.4.54:2¸ÛÇúùä‡íG	Manhwatopen"https://manhwatop.com0*õ
 
 Manhwa XXL*eu.kanade.tachiyomi.extension.en.manhwaxxl÷
-rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.manhwaxxl-v1.4.6.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.manhwaxxl.png"1.4(21.4.6:3—ÅÓ¯«‰ƒ§
+rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.manhwaxxl-v1.4.7.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.manhwaxxl.png"1.4(21.4.7:3—ÅÓ¯«‰ƒ§
 Manhwa XXLen"https://hentaitnt.net0*ù
 
 ManhwaZone+eu.kanade.tachiyomi.extension.en.manhwazoneù
 shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.manhwazone-v1.4.1.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.manhwazone.png"1.4(21.4.1:4ãÎàüÖ¡Ë
 ManhwaZoneen"https://manhwazone.com0*ñ
 	Megatokyo*eu.kanade.tachiyomi.extension.en.megatokyo÷
-rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.megatokyo-v1.4.4.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.megatokyo.png"1.4(21.4.4:0ˆûù««£³›$	Megatokyoen"https://megatokyo.com*ó
+rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.megatokyo-v1.4.5.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.megatokyo.png"1.4(21.4.5:0ˆûù««£³›$	Megatokyoen"https://megatokyo.com*ó
 	Mehgazone*eu.kanade.tachiyomi.extension.en.mehgazone÷
 rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.mehgazone-v1.4.2.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.mehgazone.png"1.4(21.4.2:2Ëë„ë»Š¹%	Mehgazoneen"https://mehgazone.com0*æ
 MeiToon(eu.kanade.tachiyomi.extension.en.meitoonó
@@ -1044,7 +1044,7 @@ xhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 Multporn)eu.kanade.tachiyomi.extension.en.multpornô
 qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.multporn-v1.4.6.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.multporn.png"1.4(21.4.6:0ï‘«³½˜®ÊMultpornen"https://multporn.net0*û
 	MurimScan*eu.kanade.tachiyomi.extension.en.murimscanø
-shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.murimscan-v1.4.50.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.murimscan.png"1.4(221.4.50:8™»úãò«ÓÔL	MurimScanen"https://www.murimscans.site0*‹
+shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.murimscan-v1.4.51.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.murimscan.png"1.4(321.4.51:8™»úãò«ÓÔL	MurimScanen"https://www.murimscans.site0*‹
 MyAdultComics.eu.kanade.tachiyomi.extension.en.myadultcomicsÿ
 vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.myadultcomics-v1.4.1.apk„https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.myadultcomics.png"1.4(21.4.1::½ş©¹ñ‘‘9MyAdultComicsen"https://myadultcomics.com0*‘
 MyHentaiComics/eu.kanade.tachiyomi.extension.en.myhentaicomics
@@ -1076,7 +1076,7 @@ Nyanu Kafeen"https://nyanukafe.com*î
 	Nyx Scans)eu.kanade.tachiyomi.extension.en.nyxscansõ
 rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.nyxscans-v1.4.28.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.nyxscans.png"1.4(21.4.28:/šÎÅğ Íàé	Nyx Scansen"https://nyxscans.com*‡
 OctopusManga-eu.kanade.tachiyomi.extension.en.octopusmangaş
-vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.octopusmanga-v1.4.52.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.octopusmanga.png"1.4(421.4.52:8½Ÿ‰š’¿§‰#OctopusMangaen"https://octopusmanga.com0*Ş
+vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.octopusmanga-v1.4.53.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.octopusmanga.png"1.4(521.4.53:8½Ÿ‰š’¿§‰#OctopusMangaen"https://octopusmanga.com0*Ş
 Oglaf&eu.kanade.tachiyomi.extension.en.oglafî
 nhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.oglaf-v1.4.4.apk|https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.oglaf.png"1.4(21.4.4:.†™Øï±î¥ùOglafen"https://www.oglaf.com0*‰
 Oh Joy Sex Toy,eu.kanade.tachiyomi.extension.en.ohjoysextoyû
@@ -1224,13 +1224,13 @@ thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 Solar and Sundry/eu.kanade.tachiyomi.extension.en.solarandsundry
 whttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.solarandsundry-v1.4.2.apk…https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.solarandsundry.png"1.4(21.4.2:9æ¬®ŸÙ¹ÏdSolar and Sundryen"https://sas-api.fly.dev*ì
 SpyFakku)eu.kanade.tachiyomi.extension.en.spyfakkuõ
-rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.spyfakku-v1.4.15.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.spyfakku.png"1.4(21.4.15:.¶ŒÜ°ÊÅ‰VSpyFakkuen"https://hentalk.pw0*ù
+rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.spyfakku-v1.4.16.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.spyfakku.png"1.4(21.4.16:.¶ŒÜ°ÊÅ‰VSpyFakkuen"https://hentalk.pw0*ù
 
 StoneScape+eu.kanade.tachiyomi.extension.en.stonescapeú
 thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.stonescape-v1.4.49.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.stonescape.png"1.4(121.4.49:2¦½ÍêíƒŠR
 StoneScapeen"https://stonescape.xyz*·
 Sunshine Butterfly Scans7eu.kanade.tachiyomi.extension.en.sunshinebutterflyscans“
-€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.sunshinebutterflyscans-v1.4.39.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.sunshinebutterflyscans.png"1.4('21.4.39:=£äŸ°çêçÆSunshine Butterfly Scansen"https://wings.sbs0*ı
+€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.sunshinebutterflyscans-v1.4.40.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.sunshinebutterflyscans.png"1.4((21.4.40:=£äŸ°çêçÆSunshine Butterfly Scansen"https://wings.sbs0*ı
 
 SUPER MEGA*eu.kanade.tachiyomi.extension.en.supermega÷
 rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.supermega-v1.4.4.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.supermega.png"1.4(21.4.4:;ı’Î¡İ½ûÒm
@@ -1267,7 +1267,7 @@ qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.toonily-v1.4.67.apk~https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.toonily.png"1.4(C21.4.67:.ÿÜË¾çó¦„HToonilyen"https://toonily.com0*ô
 
 Toonily.me*eu.kanade.tachiyomi.extension.en.toonilymeø
-shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.toonilyme-v1.4.26.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.toonilyme.png"1.4(21.4.26:0È¢°çÎø
+shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.toonilyme-v1.4.27.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.toonilyme.png"1.4(21.4.27:0È¢°çÎø
 Toonily.meen"https://toontop.io0*è
 Toonizy(eu.kanade.tachiyomi.extension.en.toonizyó
 qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.toonizy-v1.4.52.apk~https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.toonizy.png"1.4(421.4.52:.¸Û«İ‚ğ¨€KToonizyen"https://toonizy.com0*ö
@@ -1300,7 +1300,7 @@ KokoMangas,eu.kanade.tachiyomi.extension.en.wearehungerü
 uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.wearehunger-v1.4.54.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.wearehunger.png"1.4(621.4.54:3¡úìç£·åh
 KokoMangasen"https://kokomangas.com0*ö
 	Webcomics*eu.kanade.tachiyomi.extension.en.webcomicsø
-shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.webcomics-v1.4.11.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.webcomics.png"1.4(21.4.11:3­ÚÒİÁ©íßh	Webcomicsen"https://webcomicsapp.com*
+shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.webcomics-v1.4.12.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.webcomics.png"1.4(21.4.12:3­ÚÒİÁ©íßh	Webcomicsen"https://webcomicsapp.com*
 Webdex Scans,eu.kanade.tachiyomi.extension.en.webdexscansü
 uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.webdexscans-v1.4.52.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.webdexscans.png"1.4(421.4.52:5×÷ñéÇøwWebdex Scansen"https://webdexscans.com*ğ
 WebNovel)eu.kanade.tachiyomi.extension.en.webnovelõ
@@ -1334,9 +1334,9 @@ thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 YakshaComics-eu.kanade.tachiyomi.extension.en.yakshacomicsş
 vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.yakshacomics-v1.4.54.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.yakshacomics.png"1.4(621.4.54:6ü¶ª¥ü±ÜÍCYakshaComicsen"https://yakshacomics.com*æ
 YaoiHot(eu.kanade.tachiyomi.extension.en.yaoihotò
-phttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.yaoihot-v1.4.1.apk~https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.yaoihot.png"1.4(21.4.1:.”ÏÑöïø á&YaoiHoten"https://yaoihot.com0*è
+phttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.yaoihot-v1.4.1.apk~https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.yaoihot.png"1.4(21.4.1:.”ÏÑöïø á&YaoiHoten"https://yaoihot.com0*ç
 Yaoihub(eu.kanade.tachiyomi.extension.en.yaoihubó
-qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.yaoihub-v1.4.55.apk~https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.yaoihub.png"1.4(721.4.55:.ô„“ÉÊ¸†]Yaoihuben"https://yaoihub.org0*î
+qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.yaoihub-v1.4.56.apk~https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.yaoihub.png"1.4(821.4.56:-ô„“ÉÊ¸†]Yaoihuben"https://yaoihub.me0*î
 YaoiScan)eu.kanade.tachiyomi.extension.en.yaoiscanõ
 rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.yaoiscan-v1.4.52.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.yaoiscan.png"1.4(421.4.52:0¿šÓ¸ü´×Î=YaoiScanen"https://yaoiscan.com0*×
 Yorai&eu.kanade.tachiyomi.extension.en.yoraiî
@@ -1346,9 +1346,9 @@ shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 Zinmanga)eu.kanade.tachiyomi.extension.en.zinmangaõ
 rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.zinmanga-v1.4.55.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.zinmanga.png"1.4(721.4.55:0æûêÚğ²ÊSZinmangaen"https://mangazin.org0*‚
 Zinmanga.net,eu.kanade.tachiyomi.extension.en.zinmanganetü
-uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.zinmanganet-v1.4.53.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.zinmanganet.png"1.4(521.4.53:6½òßâ¢¸çÉZinmanga.neten"https://www.zinmanga.net*Ù
+uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.zinmanganet-v1.4.54.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.zinmanganet.png"1.4(621.4.54:6½òßâ¢¸çÉZinmanga.neten"https://www.zinmanga.net*Ù
 AKAYA&eu.kanade.tachiyomi.extension.es.akayaî
-nhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.akaya-v1.4.4.apk|https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.akaya.png"1.4(21.4.4:)ô‘ÅÕ‹Ï§	AKAYAes"https://akaya.io0*ğ
+nhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.akaya-v1.4.5.apk|https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.akaya.png"1.4(21.4.5:)ô‘ÅÕ‹Ï§	AKAYAes"https://akaya.io0*ğ
 AnzManga)eu.kanade.tachiyomi.extension.es.anzmangaô
 qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.anzmanga-v1.4.1.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.anzmanga.png"1.4(21.4.1:4µ†ÓÖòŞ«fAnzMangaes"https://www.anzmanga25.com*€
 ApollComics,eu.kanade.tachiyomi.extension.es.apollcomicsü
@@ -1372,7 +1372,7 @@ zhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 Catharsis World/eu.kanade.tachiyomi.extension.es.catharsisworld‚
 xhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.catharsisworld-v1.4.67.apk…https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.catharsisworld.png"1.4(C21.4.67:C¾í¥ùµÑ'Catharsis Worldes" https://newcatharsis.dig-it.info0*ó
 Catoons+eu.kanade.tachiyomi.extension.es.catmanhwasú
-thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.catmanhwas-v1.4.54.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.catmanhwas.png"1.4(621.4.54:/¶Ğì¤ÄŠ×ÿCatoonses"https://cattoons.org0*’
+thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.catmanhwas-v1.4.55.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.catmanhwas.png"1.4(721.4.55:/¶Ğì¤ÄŠ×ÿCatoonses"https://cattoons.org0*’
 Celestial Moon.eu.kanade.tachiyomi.extension.es.celestialmoon€
 whttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.celestialmoon-v1.4.33.apk„https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.celestialmoon.png"1.4(!21.4.33:>Á—ş¤¦ÃìkCelestial Moones"https://celestialmoonscan.es0*“
 Cerberus Series/eu.kanade.tachiyomi.extension.es.cerberusseries‚
@@ -1384,9 +1384,9 @@ phttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 Colorcito Scan.eu.kanade.tachiyomi.extension.es.colorcitoscanÿ
 vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.colorcitoscan-v1.4.5.apk„https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.colorcitoscan.png"1.4(21.4.5:=¶×‚É»•ÁColorcito Scanes"https://colorcitotoons.site0*§
 Dark Room Fansub/eu.kanade.tachiyomi.extension.es.darkroomfansub‚
-xhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.darkroomfansub-v1.4.15.apk…https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.darkroomfansub.png"1.4(21.4.15:N ¡´ª¶éö·&Dark Room Fansubes"*https://lector-darkroomfansub.blogspot.com0*
+xhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.darkroomfansub-v1.4.16.apk…https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.darkroomfansub.png"1.4(21.4.16:N ¡´ª¶éö·&Dark Room Fansubes"*https://lector-darkroomfansub.blogspot.com0*
 Dat-Gar Scan1eu.kanade.tachiyomi.extension.es.datgarscanlation†
-zhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.datgarscanlation-v1.4.15.apk‡https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.datgarscanlation.png"1.4(21.4.15:CìœÁ¶º¾ÉDat-Gar Scanes"%https://datgarscanlation.blogspot.com*‡
+zhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.datgarscanlation-v1.4.16.apk‡https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.datgarscanlation.png"1.4(21.4.16:CìœÁ¶º¾ÉDat-Gar Scanes"%https://datgarscanlation.blogspot.com*‡
 DoujinHentai-eu.kanade.tachiyomi.extension.es.doujinhentaiş
 vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.doujinhentai-v1.4.50.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.doujinhentai.png"1.4(221.4.50:8“òßñÉµ›‡6DoujinHentaies"https://doujinhentai.net0*
 DoujinsHell,eu.kanade.tachiyomi.extension.es.doujinshellü
@@ -1404,7 +1404,7 @@ thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 EternalMangas.eu.kanade.tachiyomi.extension.es.eternalmangas€
 whttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.eternalmangas-v1.4.26.apk„https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.eternalmangas.png"1.4(21.4.26::»ëª¬ÒÛà¤EternalMangases"https://eternalmangas.org0*–
 Gistamis House.eu.kanade.tachiyomi.extension.es.gistamishouse€
-whttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.gistamishouse-v1.4.18.apk„https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.gistamishouse.png"1.4(21.4.18:B˜¯ê¦¡è„éGistamis Housees" https://pruebaxd12g.blogspot.com0*™
+whttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.gistamishouse-v1.4.19.apk„https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.gistamishouse.png"1.4(21.4.19:B˜¯ê¦¡è„éGistamis Housees" https://pruebaxd12g.blogspot.com0*™
 Hades no Fansub.eu.kanade.tachiyomi.extension.es.hadesnofansub€
 whttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.hadesnofansub-v1.4.57.apk„https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.hadesnofansub.png"1.4(921.4.57:D‹ˆË‡ß¼™¬sHades no Fansubes"!https://lectorhades.latamtoon.com0*…
 Harem de Kira,eu.kanade.tachiyomi.extension.es.haremdekiraü
@@ -1455,9 +1455,9 @@ xhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 LeerCapitulo-eu.kanade.tachiyomi.extension.es.leercapituloş
 vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.leercapitulo-v1.4.17.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.leercapitulo.png"1.4(21.4.17:9ºÇ§·ô¶À‚NLeerCapituloes"https://www.leercapitulo.co*‚
 LeerMangaEsp-eu.kanade.tachiyomi.extension.es.leermangaespı
-uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.leermangaesp-v1.4.2.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.leermangaesp.png"1.4(21.4.2:5†×¿ù©Ù‘ßqLeerMangaEspes"https://mangalect.org0*ì
+uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.leermangaesp-v1.4.3.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.leermangaesp.png"1.4(21.4.3:5†×¿ù©Ù‘ßqLeerMangaEspes"https://mangalect.org0*ô
 Lmtos+eu.kanade.tachiyomi.extension.es.lmtoonlineú
-thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.lmtoonline-v1.4.54.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.lmtoonline.png"1.4(621.4.54:*º–½ÉöåŒ¨kLmtoses"https://lmtos.net0*ú
+thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.lmtoonline-v1.4.55.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.lmtoonline.png"1.4(721.4.55:2º–½ÉöåŒ¨kLmtoses"https://nanaseproject.com0*ú
 	Lolivault*eu.kanade.tachiyomi.extension.es.lolivault÷
 rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.lolivault-v1.4.5.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.lolivault.png"1.4(21.4.5:9ò•ºË’çÚ	Lolivaultes"https://lector.lolivault.net0*ƒ
 Luna Pieces+eu.kanade.tachiyomi.extension.es.lunapiecesú
@@ -1533,17 +1533,17 @@ RichtoScan+eu.kanade.tachiyomi.extension.es.richtoscanú
 thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.richtoscan-v1.4.57.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.richtoscan.png"1.4(921.4.57:3ÔÅß¨îË×£
 RichtoScanes"https://r1.richtoon.top*‰
 SapphireScan-eu.kanade.tachiyomi.extension.es.sapphirescanş
-vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.sapphirescan-v1.4.53.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.sapphirescan.png"1.4(521.4.53::òç‰Óî˜œ¤|SapphireScanes"https://www.sapphirescan.com*€
+vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.sapphirescan-v1.4.54.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.sapphirescan.png"1.4(621.4.54::òç‰Óî˜œ¤|SapphireScanes"https://www.sapphirescan.com*€
 Shadow Manga,eu.kanade.tachiyomi.extension.es.shadowmangaû
 thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.shadowmanga-v1.4.4.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.shadowmanga.png"1.4(21.4.4:6–»ªÎ‹³NShadow Mangaes"https://shademanga.com0*ñ
 	SkyMangas*eu.kanade.tachiyomi.extension.es.skymangas÷
-rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.skymangas-v1.4.4.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.skymangas.png"1.4(21.4.4:0‡üšä…¿¸õx	SkyMangases"https://skymangas.com*÷
+rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.skymangas-v1.4.5.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.skymangas.png"1.4(21.4.5:0‡üšä…¿¸õx	SkyMangases"https://skymangas.com*÷
 
 Spicy Scan*eu.kanade.tachiyomi.extension.es.spicyscan÷
 rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.spicyscan-v1.4.4.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.spicyscan.png"1.4(21.4.4:5ìîÒûŒºÿı$
 Spicy Scanes"https://spicyseries.com0*ó
 	Submanhwa*eu.kanade.tachiyomi.extension.es.submanhwa÷
-rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.submanhwa-v1.4.8.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.submanhwa.png"1.4(21.4.8:2ºÍ‹ÅÍË›ã	Submanhwaes"https://submanhwa.com0*‡
+rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.submanhwa-v1.4.9.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.submanhwa.png"1.4(	21.4.9:2ºÍ‹ÅÍË›ã	Submanhwaes"https://submanhwa.com0*‡
 Taurus Fansub-eu.kanade.tachiyomi.extension.es.taurusfansubş
 vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.taurusfansub-v1.4.61.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.taurusfansub.png"1.4(=21.4.61:7øƒÖØ’œ›ÊGTaurus Fansubes"https://lectortaurus.com*‹
 Temple Scan.eu.kanade.tachiyomi.extension.es.templescanesp€
@@ -1579,23 +1579,23 @@ shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 Aniverse)eu.kanade.tachiyomi.extension.fr.aniverseô
 qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.aniverse-v1.4.1.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.aniverse.png"1.4(21.4.1:/²„ŞäşõBAniversefr"https://aniverse.fr0*é
 AralosBD)eu.kanade.tachiyomi.extension.fr.aralosbdô
-qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.aralosbd-v1.4.6.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.aralosbd.png"1.4(21.4.6:-ÖÆ–øŸù«bAralosBDfr"https://aralosbd.fr*€
+qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.aralosbd-v1.4.7.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.aralosbd.png"1.4(21.4.7:-ÖÆ–øŸù«bAralosBDfr"https://aralosbd.fr*€
 Astral-Manga,eu.kanade.tachiyomi.extension.fr.astralmangaü
 uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.astralmanga-v1.4.48.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.astralmanga.png"1.4(021.4.48:4±‘–´ÉšßªzAstralMangafr"https://astral-manga.fr*€
 Harmony-Scan+eu.kanade.tachiyomi.extension.fr.bananascanú
 thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.bananascan-v1.4.53.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.bananascan.png"1.4(521.4.53:7ÀÆ»Ó“‘©+Harmony-Scanfr"https://harmony-scan.fr0*ä
 BigSolo(eu.kanade.tachiyomi.extension.fr.bigsoloò
-phttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.bigsolo-v1.4.5.apk~https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.bigsolo.png"1.4(21.4.5:,µà¸ññ‚Öš=BigSolofr"https://bigsolo.org*ì
+phttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.bigsolo-v1.4.6.apk~https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.bigsolo.png"1.4(21.4.6:,µà¸ññ‚Öš=BigSolofr"https://bigsolo.org*ì
 	Blue Solo)eu.kanade.tachiyomi.extension.fr.bluesoloô
-qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.bluesolo-v1.4.4.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.bluesolo.png"1.4(21.4.4:/ç­œÍİ“‹	Blue Solofr"https://bluesolo.org*ğ
+qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.bluesolo-v1.4.5.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.bluesolo.png"1.4(21.4.5:/ç­œÍİ“‹	Blue Solofr"https://bluesolo.org*ğ
 	ChaosTrad*eu.kanade.tachiyomi.extension.fr.chaostrad÷
-rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.chaostrad-v1.4.1.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.chaostrad.png"1.4(21.4.1:/Ì¤å¯•íÑæd	ChaosTradfr"https://chaostrad.fr*û
+rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.chaostrad-v1.4.2.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.chaostrad.png"1.4(21.4.2:/Ì¤å¯•íÑæd	ChaosTradfr"https://chaostrad.fr*û
 Dassou Scan+eu.kanade.tachiyomi.extension.fr.dassouscanú
-thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.dassouscan-v1.4.51.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.dassouscan.png"1.4(321.4.51:3“úŸÁº„İÓaDassou Scanfr"https://dassouscan.com*‚
+thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.dassouscan-v1.4.52.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.dassouscan.png"1.4(421.4.52:3“úŸÁº„İÓaDassou Scanfr"https://dassouscan.com*‚
 Epsilon Scan,eu.kanade.tachiyomi.extension.fr.epsilonscanü
 uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.epsilonscan-v1.4.54.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.epsilonscan.png"1.4(621.4.54:6ú‘¹‡Š®â#Epsilon Scanfr"https://epsilonscan.to0*İ
 FMTEAM'eu.kanade.tachiyomi.extension.fr.fmteamğ
-ohttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.fmteam-v1.4.7.apk}https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.fmteam.png"1.4(21.4.7:)ëÓÖ«±ß¥íjFMTEAMfr"https://fmteam.fr*ı
+ohttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.fmteam-v1.4.8.apk}https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.fmteam.png"1.4(21.4.8:)ëÓÖ«±ß¥íjFMTEAMfr"https://fmteam.fr*ı
 
 FuryoSquad+eu.kanade.tachiyomi.extension.fr.furyosquadù
 shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.furyosquad-v1.4.5.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.furyosquad.png"1.4(21.4.5:8¸­×„ô¤ÆÛ
@@ -1619,17 +1619,17 @@ uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 	LanorTrad*eu.kanade.tachiyomi.extension.fr.lanortrad÷
 rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.lanortrad-v1.4.2.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.lanortrad.png"1.4(21.4.2:0·Šñ¡¯…Ò÷[	LanorTradfr"https://lanortrad.com*ğ
 Lelmanga)eu.kanade.tachiyomi.extension.fr.lelmangaõ
-rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.lelmanga-v1.4.33.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.lelmanga.png"1.4(!21.4.33:2÷¯í™Ü¯ÁxLelmangafr"https://www.lelmanga.com*å
+rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.lelmanga-v1.4.33.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.lelmanga.png"1.4(!21.4.33:2÷¯í™Ü¯ÁxLelmangafr"https://www.lelmanga.com*ä
 Lelscan(eu.kanade.tachiyomi.extension.fr.lelscanò
-phttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.lelscan-v1.4.2.apk~https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.lelscan.png"1.4(21.4.2:-Ö„ÖÂ“ò”ÑwLelscanfr"https://lelscans.net*õ
+phttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.lelscan-v1.4.3.apk~https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.lelscan.png"1.4(21.4.3:,Ö„ÖÂ“ò”ÑwLelscanfr"https://lelscan.net*ù
 
 Lelscan-VF*eu.kanade.tachiyomi.extension.fr.lelscanvfø
-shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.lelscanvf-v1.4.15.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.lelscanvf.png"1.4(21.4.15:1şû½áü©ÒC
-Lelscan-VFfr"https://lelscanfr.com*
+shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.lelscanvf-v1.4.17.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.lelscanvf.png"1.4(21.4.17:5şû½áü©ÒC
+Lelscan-VFfr"https://www.lelscanfr.com*
 Les Poroiniens.eu.kanade.tachiyomi.extension.fr.lesporoiniensÿ
-vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.lesporoiniens-v1.4.3.apk„https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.lesporoiniens.png"1.4(21.4.3:;Šìôä‹÷ñlLes Poroiniensfr"https://lesporoiniens.org0*
+vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.lesporoiniens-v1.4.4.apk„https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.lesporoiniens.png"1.4(21.4.4:;Šìôä‹÷ñlLes Poroiniensfr"https://lesporoiniens.org0*
 Manga-Corporation1eu.kanade.tachiyomi.extension.fr.mangacorporation…
-yhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.mangacorporation-v1.4.5.apk‡https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.mangacorporation.png"1.4(21.4.5:@†º¶˜æŸËšManga-Corporationfr"https://manga-corporation.com*ú
+yhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.mangacorporation-v1.4.6.apk‡https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.mangacorporation.png"1.4(21.4.6:@†º¶˜æŸËšManga-Corporationfr"https://manga-corporation.com*ú
 MangaHub.fr+eu.kanade.tachiyomi.extension.fr.mangahubfrú
 thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.mangahubfr-v1.4.54.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.mangahubfr.png"1.4(621.4.54:2²ç­“êıñÜ-MangaHub.frfr"https://mangahub.fr0*‚
 Mangakawaii,eu.kanade.tachiyomi.extension.fr.mangakawaiiü
@@ -1647,7 +1647,7 @@ zhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 Ono$eu.kanade.tachiyomi.extension.fr.onoê
 lhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.ono-v1.4.2.apkzhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.ono.png"1.4(21.4.2:+Üüƒ²èùĞÏDOnofr"https://www.ono.live0*€
 Ortega Scans,eu.kanade.tachiyomi.extension.fr.ortegascansû
-thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.ortegascans-v1.4.1.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.ortegascans.png"1.4(21.4.1:6ÆÉ™Ø¥ã©wOrtega Scansfr"https://ortegascans.fr0*Š
+thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.ortegascans-v1.4.2.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.ortegascans.png"1.4(21.4.2:6ÆÉ™Ø¥ã©wOrtega Scansfr"https://ortegascans.fr0*Š
 Pantheon Scan-eu.kanade.tachiyomi.extension.fr.pantheonscanş
 vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.pantheonscan-v1.4.53.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.pantheonscan.png"1.4(521.4.53::¶üëæğµPantheon Scanfr"https://pantheon-scan.com0*ô
 
@@ -1655,11 +1655,11 @@ Pornhwa.fr*eu.kanade.tachiyomi.extension.fr.pornhwafrø
 shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.pornhwafr-v1.4.32.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.pornhwafr.png"1.4( 21.4.32:0À¶ÒşñÇõò<
 Pornwha.frfr"https://pornhwa.fr0*
 Poseidon Scans.eu.kanade.tachiyomi.extension.fr.poseidonscans€
-whttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.poseidonscans-v1.4.51.apk„https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.poseidonscans.png"1.4(321.4.51::éÆß±ìıˆ‚|Poseidon Scansfr"https://poseidon-scans.net*ó
+whttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.poseidonscans-v1.4.51.apk„https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.poseidonscans.png"1.4(321.4.51::éÆß±ìıˆ‚|Poseidon Scansfr"https://poseidon-scans.net*ö
 
 Rimu Scans*eu.kanade.tachiyomi.extension.fr.rimuscansø
-shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.rimuscans-v1.4.35.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.rimuscans.png"1.4(#21.4.35:/í¾ƒÄ¦Î¬ê
-Rimu Scansfr"https://rimuscan.fr*ş
+shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.rimuscans-v1.4.36.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.rimuscans.png"1.4($21.4.36:2í¾ƒÄ¦Î¬ê
+Rimu Scansfr"https://rimucomics.com*ş
 X-Manga/eu.kanade.tachiyomi.extension.fr.scanhentaimenu‚
 xhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.scanhentaimenu-v1.4.56.apk…https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.scanhentaimenu.png"1.4(821.4.56:.Èºÿ›ßÃÒ9X-Mangafr"https://x-manga.org0*ú
 
@@ -1693,7 +1693,7 @@ rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 Luvyaa'eu.kanade.tachiyomi.extension.id.Luvyaañ
 phttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.Luvyaa-v1.4.37.apk}https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.Luvyaa.png"1.4(%21.4.37:.¸±„ ¯Û¡Luvyaaid"https://v5.luvyaa.co0*è
 Aarlas'eu.kanade.tachiyomi.extension.id.aarlasñ
-phttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.aarlas-v1.4.16.apk}https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.aarlas.png"1.4(21.4.16:2Ş¾òÖÃ–“ZAarlasid"https://www.arlas.online0*†
+phttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.aarlas-v1.4.17.apk}https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.aarlas.png"1.4(21.4.17:2Ş¾òÖÃ–“ZAarlasid"https://www.arlas.online0*†
 Ainz Scans ID,eu.kanade.tachiyomi.extension.id.ainzscansidü
 uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.ainzscansid-v1.4.35.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.ainzscansid.png"1.4(#21.4.35:9Ü©·ë‹æâ^Ainz Scans IDid"https://v3.ainzscans01.com*„
 Astral Scans,eu.kanade.tachiyomi.extension.id.astralscansü
@@ -1727,7 +1727,7 @@ rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 Hwago&eu.kanade.tachiyomi.extension.id.hwagoï
 ohttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.hwago-v1.4.57.apk|https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.hwago.png"1.4(921.4.57:-à¢‰µ…Ó˜LHwagoid"https://02.hwago.xyz0*ô
 ReYume+eu.kanade.tachiyomi.extension.id.inazumangaú
-thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.inazumanga-v1.4.42.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.inazumanga.png"1.4(*21.4.42:1ñ¸Â©¿Ì³ëReYumeid"https://www.re-yume.my.id*‰
+thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.inazumanga-v1.4.43.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.inazumanga.png"1.4(+21.4.43:1ñ¸Â©¿Ì³ëReYumeid"https://www.re-yume.my.id*‰
 Izanami Scans-eu.kanade.tachiyomi.extension.id.izanamiscansş
 vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.izanamiscans-v1.4.33.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.izanamiscans.png"1.4(!21.4.33:9ÂœÑïÅ”ÅIzanami Scansid"https://izanamiscans.my.id*ï
 Kanzenin)eu.kanade.tachiyomi.extension.id.kanzeninõ
@@ -1753,7 +1753,7 @@ KomikNesia+eu.kanade.tachiyomi.extension.id.komiknesiaù
 shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.komiknesia-v1.4.3.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.komiknesia.png"1.4(21.4.3:9ÿÕÛÉ„¿Ş{
 KomikNesiaid"https://v1.komiknesiaku.com0*¡
 Komik Next G Online1eu.kanade.tachiyomi.extension.id.komiknextgonline…
-yhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.komiknextgonline-v1.4.2.apk‡https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.komiknextgonline.png"1.4(21.4.2:Aºß¹§ó±±˜QKomik Next G Onlineid"https://komiknextgonline.com*‡
+yhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.komiknextgonline-v1.4.3.apk‡https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.komiknextgonline.png"1.4(21.4.3:Aºß¹§ó±±˜QKomik Next G Onlineid"https://komiknextgonline.com*‡
 Komik Station-eu.kanade.tachiyomi.extension.id.komikstationş
 vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.komikstation-v1.4.39.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.komikstation.png"1.4('21.4.39:7ı®¿Î‹ªUKomik Stationid"https://komikstation.org*ï
 Komiktap)eu.kanade.tachiyomi.extension.id.komiktapõ
@@ -1775,7 +1775,7 @@ Kuro Manga*eu.kanade.tachiyomi.extension.id.kuromangaø
 shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.kuromanga-v1.4.32.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.kuromanga.png"1.4( 21.4.32:0ùô²ÿÛî÷š1
 Kuro Mangaid"https://kuromanga.me*ì
 LepoyTL(eu.kanade.tachiyomi.extension.id.lepoytló
-qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.lepoytl-v1.4.15.apk~https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.lepoytl.png"1.4(21.4.15:2†ÅƒÒú¨LepoyTLid"https://www.lepoytl.my.id*ù
+qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.lepoytl-v1.4.16.apk~https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.lepoytl.png"1.4(21.4.16:2†ÅƒÒú¨LepoyTLid"https://www.lepoytl.my.id*ù
 	LianScans*eu.kanade.tachiyomi.extension.id.lianscansø
 shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.lianscans-v1.4.34.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.lianscans.png"1.4("21.4.34:6£ÛÏËÿô©{	LianScansid"https://www.lianscans.com0*÷
 
@@ -1801,20 +1801,20 @@ thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 ManhwaLand.mom.eu.kanade.tachiyomi.extension.id.manhwalandmom€
 whttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.manhwalandmom-v1.4.12.apk„https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.manhwalandmom.png"1.4(21.4.12:=çû“ÚÕµ;ManhwaLand.momid"https://05c.manhwaland.land0*‹
 Manhwalist.org.eu.kanade.tachiyomi.extension.id.manhwalistorg€
-whttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.manhwalistorg-v1.4.33.apk„https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.manhwalistorg.png"1.4(!21.4.33:7›²½ŒÿŞæ§Manhwalist.orgid"https://isekaikomik.com*ê
+whttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.manhwalistorg-v1.4.33.apk„https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.manhwalistorg.png"1.4(!21.4.33:7›²½ŒÿŞæ§Manhwalist.orgid"https://isekaikomik.com*ë
 MG Komik(eu.kanade.tachiyomi.extension.id.mgkomikó
-qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.mgkomik-v1.4.74.apk~https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.mgkomik.png"1.4(J21.4.74:/ÚÍ‰Ã§¢èQMG Komikid"https://id.mgkomik.cc*î
+qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.mgkomik-v1.4.75.apk~https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.mgkomik.png"1.4(K21.4.75:0ÚÍ‰Ã§¢èQMG Komikid"https://one.mgkomik.to*î
 Mihentai)eu.kanade.tachiyomi.extension.id.mihentaiõ
 rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.mihentai-v1.4.35.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.mihentai.png"1.4(#21.4.35:0ğçœ¾å‡Ì+Mihentaiid"https://mihentai.net0*î
 MikoRoku)eu.kanade.tachiyomi.extension.id.mikorokuõ
-rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.mikoroku-v1.4.20.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.mikoroku.png"1.4(21.4.20:0øğÿİ¤¡wMikoRokuid"https://mikoroku.com0*ş
+rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.mikoroku-v1.4.21.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.mikoroku.png"1.4(21.4.21:0øğÿİ¤¡wMikoRokuid"https://mikoroku.com0*ş
 Narasi Ninja,eu.kanade.tachiyomi.extension.id.narasininjaû
 thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.narasininja-v1.4.2.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.narasininja.png"1.4(21.4.2:4Ş²Ò”¤Ã–óANarasiNinjaid"https://narasininja.net*Ú
 Natsu&eu.kanade.tachiyomi.extension.id.natsuï
 ohttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.natsu-v1.4.35.apk|https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.natsu.png"1.4(#21.4.35:(Ôÿ¾Ùİ´‘æ
 Natsuid"https://natsu.one*Š
 NgamenKomik,eu.kanade.tachiyomi.extension.id.ngamenkomikü
-uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.ngamenkomik-v1.4.14.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.ngamenkomik.png"1.4(21.4.14:?§òºÖâ…ù?NgamenKomikid""https://ngamenkomik05.blogspot.com*ü
+uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.ngamenkomik-v1.4.15.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.ngamenkomik.png"1.4(21.4.15:?§òºÖâ…ù?NgamenKomikid""https://ngamenkomik05.blogspot.com*ü
 Ngomik (unoriginal)'eu.kanade.tachiyomi.extension.id.ngomikñ
 phttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.ngomik-v1.4.38.apk}https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.ngomik.png"1.4(&21.4.38:9ç¸ÌóÚı²JNgomik (unoriginal)id"https://02.ngomik.cc*ê
 Noromax(eu.kanade.tachiyomi.extension.id.noromaxó
@@ -1851,7 +1851,7 @@ shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.shirodoujin-v1.4.4.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.shirodoujin.png"1.4(21.4.4:7¡†•·àÊÃuShiro Doujinid"https://shirodoujin.com0*‚
 
 ShiyuraSub+eu.kanade.tachiyomi.extension.id.shiyurasubú
-thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.shiyurasub-v1.4.14.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.shiyurasub.png"1.4(21.4.14:;½¤Øª©¬èÎb
+thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.shiyurasub-v1.4.15.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.shiyurasub.png"1.4(21.4.15:;½¤Øª©¬èÎb
 ShiyuraSubid"https://shiyurasub.blogspot.com*í
 Siikomik)eu.kanade.tachiyomi.extension.id.siimangaõ
 rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.siimanga-v1.4.54.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.siimanga.png"1.4(621.4.54:/€½ÖìÇó‹BSiikomikid"https://siikomik.id0*ò
@@ -1864,10 +1864,10 @@ Soul Scansid"https://v1.soulscans.org*ï
 TheManga)eu.kanade.tachiyomi.extension.id.themangaõ
 rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.themanga-v1.4.49.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.themanga.png"1.4(121.4.49:1®î²›ÒÆ×Ô9TheMangaid"https://themanga.site0*ù
 	Tooncubus*eu.kanade.tachiyomi.extension.id.tooncubusø
-shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.tooncubus-v1.4.13.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.tooncubus.png"1.4(21.4.13:6ğØº«ô—ïu	Tooncubusid"https://www.tooncubus.top0*û
+shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.tooncubus-v1.4.14.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.tooncubus.png"1.4(21.4.14:6ğØº«ô—ïu	Tooncubusid"https://www.tooncubus.top0*û
 
 Ulas Comic*eu.kanade.tachiyomi.extension.id.ulascomicø
-shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.ulascomic-v1.4.13.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.ulascomic.png"1.4(21.4.13:7¦‡µæÍş¤
+shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.ulascomic-v1.4.14.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.ulascomic.png"1.4(21.4.14:7¦‡µæÍş¤
 Ulas Comicid"https://www.ulascomic01.xyz*÷
 
 West Manga*eu.kanade.tachiyomi.extension.id.westmangaø
@@ -1883,12 +1883,12 @@ uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 AnimeShinigami/eu.kanade.tachiyomi.extension.it.animeshinigami‚
 xhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-it.animeshinigami-v1.4.52.apk…https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.it.animeshinigami.png"1.4(421.4.52:>ÍøŒî²Ø£rAnimeShinigamiit"https://www.animeshinigami.com*ì
 DDT Team(eu.kanade.tachiyomi.extension.it.ddtteamò
-phttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-it.ddtteam-v1.4.5.apk~https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.it.ddtteam.png"1.4(21.4.5:3’£–¢ê¦ƒ‡EDDT Teamit"https://ddt.hastateam.com*ı
+phttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-it.ddtteam-v1.4.6.apk~https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.it.ddtteam.png"1.4(21.4.6:3’£–¢ê¦ƒ‡EDDT Teamit"https://ddt.hastateam.com*ı
 GTO The Great Site$eu.kanade.tachiyomi.extension.it.gtoê
-lhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-it.gto-v1.4.7.apkzhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.it.gto.png"1.4(21.4.7:FöÖõ’ØÚù½&GTO The Great Siteit""https://reader.gtothegreatsite.net*ú
+lhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-it.gto-v1.4.8.apkzhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.it.gto.png"1.4(21.4.8:FöÖõ’ØÚù½&GTO The Great Siteit""https://reader.gtothegreatsite.net*ú
 
 Hasta Team*eu.kanade.tachiyomi.extension.it.hastateam÷
-rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-it.hastateam-v1.4.5.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.it.hastateam.png"1.4(21.4.5:8¹­ÛğÍÇÿ¿-
+rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-it.hastateam-v1.4.6.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.it.hastateam.png"1.4(21.4.6:8¹­ÛğÍÇÿ¿-
 Hasta Teamit"https://reader.hastateam.com*
 HentaiArchive.eu.kanade.tachiyomi.extension.it.hentaiarchiveÿ
 vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-it.hentaiarchive-v1.4.3.apk„https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.it.hentaiarchive.png"1.4(21.4.3:?ÛäÒ¿î”€THentaiArchiveit"https://www.hentai-archive.com0*Š
@@ -1897,7 +1897,7 @@ vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 Juin Jutsu Team Reader4eu.kanade.tachiyomi.extension.it.juinjutsuteamreader‹
 |https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-it.juinjutsuteamreader-v1.4.5.apkŠhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.it.juinjutsuteamreader.png"1.4(21.4.5:GÃğ¼íåÖâÙJuin Jutsu Team Readerit"https://www.juinjutsureader.ovh*ê
 LupiTeam)eu.kanade.tachiyomi.extension.it.lupiteamô
-qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-it.lupiteam-v1.4.7.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.it.lupiteam.png"1.4(21.4.7:.Ş¬É™’ÒŠ‡LupiTeamit"https://lupiteam.net*ü
+qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-it.lupiteam-v1.4.8.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.it.lupiteam.png"1.4(21.4.8:.Ş¬É™’ÒŠ‡LupiTeamit"https://lupiteam.net*ü
 
 Mangaworld+eu.kanade.tachiyomi.extension.it.mangaworldú
 thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-it.mangaworld-v1.4.14.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.it.mangaworld.png"1.4(21.4.14:5ŒöğêİÀŞb
@@ -1907,11 +1907,12 @@ xhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 NIFTeam(eu.kanade.tachiyomi.extension.it.nifteamò
 phttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-it.nifteam-v1.4.6.apk~https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.it.nifteam.png"1.4(21.4.6:2ã¥ô–æ¬ô¼lNIFTeamit"https://read-nifteam.info*‰
 Phoenix Scans-eu.kanade.tachiyomi.extension.it.phoenixscansı
-uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-it.phoenixscans-v1.4.8.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.it.phoenixscans.png"1.4(21.4.8:;Ÿ¼¥ıœ£ğ†WPhoenix Scansit"https://www.phoenixscans.com*‡
+uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-it.phoenixscans-v1.4.9.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.it.phoenixscans.png"1.4(	21.4.9:;Ÿ¼¥ıœ£ğ†WPhoenix Scansit"https://www.phoenixscans.com*‡
 Shinobi Scans-eu.kanade.tachiyomi.extension.it.shinobiscansş
-vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-it.shinobiscans-v1.4.52.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.it.shinobiscans.png"1.4(421.4.52:7÷›¼ãÕÆ©kShinobi Scansit"https://shinobiscans.com*•
-TuttoAnimeManga0eu.kanade.tachiyomi.extension.it.tuttoanimemangaƒ
-xhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-it.tuttoanimemanga-v1.4.9.apk†https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.it.tuttoanimemanga.png"1.4(	21.4.9:<ÊĞÁˆĞøæ–TuttoAnimeMangait"https://tuttoanimemanga.net*
+vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-it.shinobiscans-v1.4.52.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.it.shinobiscans.png"1.4(421.4.52:7÷›¼ãÕÆ©kShinobi Scansit"https://shinobiscans.com*—
+TuttoAnimeManga0eu.kanade.tachiyomi.extension.it.tuttoanimemanga„
+yhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-it.tuttoanimemanga-v1.4.10.apk†https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.it.tuttoanimemanga.png"1.4(
+21.4.10:<ÊĞÁˆĞøæ–TuttoAnimeMangait"https://tuttoanimemanga.net*
 Walpurgi Scan.eu.kanade.tachiyomi.extension.it.walpurgisscan€
 whttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-it.walpurgisscan-v1.4.39.apk„https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.it.walpurgisscan.png"1.4('21.4.39::µç¡­½¡‘[Walpurgi Scanit"https://www.walpurgiscan.it*û
 
@@ -1933,7 +1934,7 @@ qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 C%eu.kanade.tachiyomi.extension.ja.cmoaì
 mhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ja.cmoa-v1.4.1.apk{https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ja.cmoa.png"1.4(21.4.1:,‹Ó§ƒƒÊãúC'moAja"https://www.cmoa.jp0*ú
 Comic Boost+eu.kanade.tachiyomi.extension.ja.comicboostù
-shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ja.comicboost-v1.4.2.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ja.comicboost.png"1.4(21.4.2:4ú¶˜£–¢€ÀComic Boostja"https://comic-boost.com*
+shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ja.comicboost-v1.4.3.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ja.comicboost.png"1.4(21.4.3:4ú¶˜£–¢€ÀComic Boostja"https://comic-boost.com*
 Comic Border,eu.kanade.tachiyomi.extension.ja.comicborderü
 uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ja.comicborder-v1.4.10.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ja.comicborder.png"1.4(
 21.4.10:5±»¡âí úComic Borderja"https://comicborder.com*ô
@@ -2037,7 +2038,7 @@ rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 KL Raw&eu.kanade.tachiyomi.extension.ja.klrawî
 nhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ja.klraw-v1.4.4.apk|https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ja.klraw.png"1.4(21.4.4:0¡µ‡„ÛÆ •gKL Rawja"https://www.klraw.info0*Ú
 Klto9&eu.kanade.tachiyomi.extension.ja.klto9î
-nhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ja.klto9-v1.4.1.apk|https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ja.klto9.png"1.4(21.4.1:*Á‘Ã¸Ôñ–Ä+Klto9ja"https://klto9.com0*ó
+nhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ja.klto9-v1.4.2.apk|https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ja.klto9.png"1.4(21.4.2:*Á‘Ã¸Ôñ–Ä+Klto9ja"https://klto9.com0*ó
 	Kmansin09*eu.kanade.tachiyomi.extension.ja.kmansin09ø
 shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ja.kmansin09-v1.4.52.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ja.kmansin09.png"1.4(421.4.52:0Õ¥»ì§‰·“8	Kmansin09ja"https://kmansin09.top*æ
 Kumaraw(eu.kanade.tachiyomi.extension.ja.kumarawò
@@ -2082,7 +2083,7 @@ phttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ja.mangaone-v1.4.2.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ja.mangaone.png"1.4(21.4.2:0„©•à°Œù§n	Manga Oneja"https://manga-one.com*
 
 Manga-Park3eu.kanade.tachiyomi.extension.ja.mangaparkpublisher‰
-{https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ja.mangaparkpublisher-v1.4.1.apk‰https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ja.mangaparkpublisher.png"1.4(21.4.1:2¬î¾©(
+{https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ja.mangaparkpublisher-v1.4.2.apk‰https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ja.mangaparkpublisher.png"1.4(21.4.2:2¬î¾©(
 Manga-Parkja"https://manga-park.com*ş
 Manga Saison,eu.kanade.tachiyomi.extension.ja.mangasaisonû
 thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ja.mangasaison-v1.4.2.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ja.mangasaison.png"1.4(21.4.2:4ÓÿËŞÛùêÑgManga Saisonja"https://mechacomi.jp0*’
@@ -2186,11 +2187,11 @@ shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 Amuy%eu.kanade.tachiyomi.extension.pt.amuyí
 nhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.amuy-v1.4.55.apk{https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.amuy.png"1.4(721.4.55:7Ï³ªê§¨ˆûHAmuypt-BR"https://apenasmaisumyaoi.com0*†
 AnimeXNovel,eu.kanade.tachiyomi.extension.pt.animexnovelü
-uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.animexnovel-v1.4.18.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.animexnovel.png"1.4(21.4.18:;çµãª¶¢Á2AnimeXNovelpt-BR"https://www.animexnovel.com*ö
+uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.animexnovel-v1.4.19.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.animexnovel.png"1.4(21.4.19:;çµãª¶¢Á2AnimeXNovelpt-BR"https://www.animexnovel.com*ö
 	Capitoons*eu.kanade.tachiyomi.extension.pt.apecomicsø
 shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.apecomics-v1.4.47.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.apecomics.png"1.4(/21.4.47:3›ÚâçÃà>	Capitoonspt-BR"https://capitoons.com*’
 Apenas Uma FÃ£,eu.kanade.tachiyomi.extension.pt.apenasumafaü
-uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.apenasumafa-v1.4.13.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.apenasumafa.png"1.4(21.4.13:DìÍı—êÛ_Apenas Uma FÃ£pt-BR"!https://apenasuma-fa.blogspot.com*
+uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.apenasumafa-v1.4.14.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.apenasumafa.png"1.4(21.4.14:DìÍı—êÛ_Apenas Uma FÃ£pt-BR"!https://apenasuma-fa.blogspot.com*
 Argos Comics,eu.kanade.tachiyomi.extension.pt.argoscomicsü
 uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.argoscomics-v1.4.55.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.argoscomics.png"1.4(721.4.55:5„«óí·¸ô%Argos Comicspt-BR"https://aniargos.com*ı
 
@@ -2210,8 +2211,7 @@ Azuretoonspt-BR"https://azuretoons.com0*ß
 Bakai&eu.kanade.tachiyomi.extension.pt.bakaiï
 ohttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.bakai-v1.4.16.apk|https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.bakai.png"1.4(21.4.16:-¥’İß™¬«÷Bakaipt-BR"https://bakai.org0*˜
 Blackout Comics/eu.kanade.tachiyomi.extension.pt.blackoutcomics‚
-xhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.blackoutcomics-v1.4.10.apk…https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.blackoutcomics.png"1.4(
-21.4.10:@Å÷çßñùÈ‰DBlackout Comicspt-BR"https://blackoutcomics.com0*ú
+xhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.blackoutcomics-v1.4.11.apk…https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.blackoutcomics.png"1.4(21.4.11:@Å÷çßñùÈ‰DBlackout Comicspt-BR"https://blackoutcomics.com0*ú
 
 Bladetoons+eu.kanade.tachiyomi.extension.pt.bladetoonsù
 shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.bladetoons-v1.4.2.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.bladetoons.png"1.4(21.4.2:5¡ãòÁ¦´»j
@@ -2243,11 +2243,11 @@ vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 FlowerManga.net,eu.kanade.tachiyomi.extension.pt.flowermangaü
 uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.flowermanga-v1.4.56.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.flowermanga.png"1.4(821.4.56:>õ®Ø¾éıÉÌ!FlowerManga.netpt-BR"https://flowermangas.net0*™
 GALAX Scans/eu.kanade.tachiyomi.extension.pt.galaxscanlator‚
-xhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.galaxscanlator-v1.4.15.apk…https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.galaxscanlator.png"1.4(21.4.15:E¢ü†¥Â„‰MGALAX Scanspt-BR"#https://galaxscanlator.blogspot.com0*„
+xhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.galaxscanlator-v1.4.17.apk…https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.galaxscanlator.png"1.4(21.4.17:E¢ü†¥Â„‰MGALAX Scanspt-BR"#https://galaxscanlator.blogspot.com0*„
 Geass Comics,eu.kanade.tachiyomi.extension.pt.geasscomicsû
 thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.geasscomics-v1.4.4.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.geasscomics.png"1.4(21.4.4::İğåš§äålGeass Comicspt-BR"https://geasscomics.xyz0*•
 Hanmokku Scan-eu.kanade.tachiyomi.extension.pt.hanmokkuscanş
-vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.hanmokkuscan-v1.4.13.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.hanmokkuscan.png"1.4(21.4.13:EşÚİ‘×²Éù Hanmokku Scanpt-BR"!https://hanmokkuscan.blogspot.com0*ˆ
+vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.hanmokkuscan-v1.4.14.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.hanmokkuscan.png"1.4(21.4.14:EşÚİ‘×²Éù Hanmokku Scanpt-BR"!https://hanmokkuscan.blogspot.com0*ˆ
 Hentai Season-eu.kanade.tachiyomi.extension.pt.hentaiseasonı
 uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.hentaiseason-v1.4.7.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.hentaiseason.png"1.4(21.4.7::´¬ÑîÁHentai Seasonpt-BR"https://hentaiseason.com0*„
 Hentai Tokyo,eu.kanade.tachiyomi.extension.pt.hentaitokyoû
@@ -2271,9 +2271,9 @@ KuroMangaspt-BR"https://kuromangas.com*š
 Leitor de Mangas/eu.kanade.tachiyomi.extension.pt.leitordemangas‚
 xhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.leitordemangas-v1.4.52.apk…https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.leitordemangas.png"1.4(421.4.52:AÜÔ­ğ¸Œ¹[Leitor de Mangaspt-BR"https://leitordemangas.com0*‹
 Leitura Manga-eu.kanade.tachiyomi.extension.pt.leituramangaı
-uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.leituramanga-v1.4.5.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.leituramanga.png"1.4(21.4.5:=›õ“«’¹‡Leitura MangÃ¡pt-BR"https://leituramanga.net0*í
+uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.leituramanga-v1.4.6.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.leituramanga.png"1.4(21.4.6:=›õ“«’¹‡Leitura MangÃ¡pt-BR"https://leituramanga.net0*í
 Ler 999'eu.kanade.tachiyomi.extension.pt.ler999ñ
-phttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.ler999-v1.4.14.apk}https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.ler999.png"1.4(21.4.14:6³å½öÆÉ‰Ler 999pt-BR"https://ler999.blogspot.com*ù
+phttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.ler999-v1.4.15.apk}https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.ler999.png"1.4(21.4.15:6³å½öÆÉ‰Ler 999pt-BR"https://ler999.blogspot.com*ù
 
 Ler Mangas*eu.kanade.tachiyomi.extension.pt.lermangasø
 shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.lermangas-v1.4.53.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.lermangas.png"1.4(521.4.53:5—·¯Á“Óò
@@ -2283,7 +2283,7 @@ vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 Lycan Toons+eu.kanade.tachiyomi.extension.pt.lycantoonsù
 shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.lycantoons-v1.4.3.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.lycantoons.png"1.4(21.4.3:6óƒìÕ¼®Ã~Lycan Toonspt-BR"https://lycantoons.com*ö
 	Maid Scan)eu.kanade.tachiyomi.extension.pt.maidscanõ
-rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.maidscan-v1.4.61.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.maidscan.png"1.4(=21.4.61:7«Æ™„â…¥èi	Maid Scanpt-BR"https://empreguetes.wtf0*ö
+rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.maidscan-v1.4.62.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.maidscan.png"1.4(>21.4.62:7«Æ™„â…¥èi	Maid Scanpt-BR"https://empreguetes.wtf0*ö
 	MangaDash*eu.kanade.tachiyomi.extension.pt.mangadash÷
 rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.mangadash-v1.4.1.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.mangadash.png"1.4(21.4.1:5æé›‰¯“øÅ?	MangaDashpt-BR"https://mangadash.net0*÷
 
@@ -2312,7 +2312,7 @@ whttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 MiniTwo Scan,eu.kanade.tachiyomi.extension.pt.minitwoscanü
 uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.minitwoscan-v1.4.53.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.minitwoscan.png"1.4(521.4.53:: •«ì™õµ«|MiniTwo Scanpt-BR"https://minitwoscan.com0*ú
 	Monte Tai)eu.kanade.tachiyomi.extension.pt.montetaiõ
-rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.montetai-v1.4.55.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.montetai.png"1.4(721.4.55:;ãâ×ƒéĞŒ‰g	Monte Taipt-BR"https://montetaiscanlator.xyz*ó
+rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.montetai-v1.4.56.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.montetai.png"1.4(821.4.56:;ãâ×ƒéĞŒ‰g	Monte Taipt-BR"https://montetaiscanlator.xyz*ó
 	MR Tenzus)eu.kanade.tachiyomi.extension.pt.mrtenzusõ
 rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.mrtenzus-v1.4.53.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.mrtenzus.png"1.4(521.4.53:4ğ²Ñšâ‡´¥;	MR Tenzuspt-BR"https://mrtenzus.com0*¢
 Mugiwaras Oficial1eu.kanade.tachiyomi.extension.pt.mugiwarasoficial†
@@ -2334,16 +2334,16 @@ xhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.noindexscan-v1.4.57.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.noindexscan.png"1.4(921.4.57:<‰Â‡•¬ØÔÚHanami Heavenpt-BR"https://hanamiheaven.org0*ş
 
 Osaka Scan*eu.kanade.tachiyomi.extension.pt.osakascanø
-shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.osakascan-v1.4.15.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.osakascan.png"1.4(21.4.15::Ë—­ÙÚ±¼C
+shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.osakascan-v1.4.16.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.osakascan.png"1.4(21.4.16::Ë—­ÙÚ±¼C
 Osaka Scanpt-BR"https://www.osakascan.com0*ş
 	Pink Rosa)eu.kanade.tachiyomi.extension.pt.pinkrosaõ
-rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.pinkrosa-v1.4.15.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.pinkrosa.png"1.4(21.4.15:?“Š ŸğË­u	Pink Rosapt-BR"!https://scanpinkrosa.blogspot.com*•
+rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.pinkrosa-v1.4.16.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.pinkrosa.png"1.4(21.4.16:?“Š ŸğË­u	Pink Rosapt-BR"!https://scanpinkrosa.blogspot.com*•
 Pink Sea Unicorn/eu.kanade.tachiyomi.extension.pt.pinkseaunicorn‚
 xhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.pinkseaunicorn-v1.4.54.apk…https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.pinkseaunicorn.png"1.4(621.4.54:<¤´—ñÆ³ì¡#Pink Sea Unicornpt-BR"https://psunicorn.com0*Œ
 PizzariaScan-eu.kanade.tachiyomi.extension.pt.pizzariascanş
 vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.pizzariascan-v1.4.50.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.pizzariascan.png"1.4(221.4.50:=­…¯×±¤ŸĞ.PizzariaScanpt-BR"https://pizzariacomics.com0*†
 Pluma Comics,eu.kanade.tachiyomi.extension.pt.plumacomicsü
-uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.plumacomics-v1.4.49.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.plumacomics.png"1.4(121.4.49::À¢ó¿şıÖıfPluma Comicspt-BR"https://plumacomics.cloud*•
+uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.plumacomics-v1.4.50.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.plumacomics.png"1.4(221.4.50::À¢ó¿şıÖıfPluma Comicspt-BR"https://plumacomics.cloud*•
 Point Zero Toons/eu.kanade.tachiyomi.extension.pt.pointzerotoons‚
 xhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.pointzerotoons-v1.4.35.apk…https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.pointzerotoons.png"1.4(#21.4.35:<éş‰ûÚäÕPoint Zero Toonspt-BR"https://kitsuneyako.com*€
 Portal Yaoi+eu.kanade.tachiyomi.extension.pt.portalyaoiú
@@ -2386,23 +2386,21 @@ Tia Manhwapt-BR"https://tiamanhwa.com0*æ
 ToonBr'eu.kanade.tachiyomi.extension.pt.toonbrğ
 ohttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.toonbr-v1.4.3.apk}https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.toonbr.png"1.4(21.4.3:2Üˆ‰³‘çµToonBrpt-BR"https://beta.toonbr.com*«
 TraduÃ§Ãµes do Lipe0eu.kanade.tachiyomi.extension.pt.traducoesdolipe„
-yhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.traducoesdolipe-v1.4.14.apk†https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.traducoesdolipe.png"1.4(21.4.14:Lñš¹÷·‘ÎÔ2TraduÃ§Ãµes do Lipept-BR"$https://traducoesdolipe.blogspot.com*¨
+yhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.traducoesdolipe-v1.4.15.apk†https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.traducoesdolipe.png"1.4(21.4.15:Lñš¹÷·‘ÎÔ2TraduÃ§Ãµes do Lipept-BR"$https://traducoesdolipe.blogspot.com*¨
 Tsundoku TraduÃ§Ãµes2eu.kanade.tachiyomi.extension.pt.tsundokutraducoesˆ
 {https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.tsundokutraducoes-v1.4.42.apkˆhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.tsundokutraducoes.png"1.4(*21.4.42:B†ëñ«¶Â‚Tsundoku TraduÃ§Ãµespt-BR"https://tsundoku.com.br0*–
 Universo Hentai/eu.kanade.tachiyomi.extension.pt.universohentai
 whttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.universohentai-v1.4.7.apk…https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.universohentai.png"1.4(21.4.7:@Ã©›Ÿ¶²:Universo Hentaipt-BR"https://universohentai.com0*ú
 	Vegitoons*eu.kanade.tachiyomi.extension.pt.vegitoonsø
-shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.vegitoons-v1.4.10.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.vegitoons.png"1.4(
-21.4.10:7Ê…Ö‡İ‡Ìb	Vegitoonspt-BR"https://vegitoons.black0*ñ
+shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.vegitoons-v1.4.11.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.vegitoons.png"1.4(21.4.11:7Ê…Ö‡İ‡Ìb	Vegitoonspt-BR"https://vegitoons.black0*ñ
 Verdinha)eu.kanade.tachiyomi.extension.pt.verdinhaõ
-rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.verdinha-v1.4.10.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.verdinha.png"1.4(
-21.4.10:3ö—ÅÒİ²ÿª/Verdinhapt-BR"https://verdinha.wtf0*õ
+rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.verdinha-v1.4.11.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.verdinha.png"1.4(21.4.11:3ö—ÅÒİ²ÿª/Verdinhapt-BR"https://verdinha.wtf0*õ
 Wolftoon)eu.kanade.tachiyomi.extension.pt.wolftoonô
 qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.wolftoon-v1.4.4.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.wolftoon.png"1.4(21.4.4:9û•ÒàĞ—%Wolftoonpt-BR"https://wolftoon.lovable.app*ì
 XXX Yaoi(eu.kanade.tachiyomi.extension.pt.xxxyaoió
 qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.xxxyaoi-v1.4.54.apk~https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.xxxyaoi.png"1.4(621.4.54:1‘şåŞ¦ëÈ"XXX Yaoipt-BR"https://3xyaoi.com0*ˆ
 Yaoi Fan Club,eu.kanade.tachiyomi.extension.pt.yaoifanclubü
-uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.yaoifanclub-v1.4.15.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.yaoifanclub.png"1.4(21.4.15:;‚ÚõõÔÆ‹2Yaoi Fan Clubpt-BR"https://yaoifanclub.com0*‡
+uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.yaoifanclub-v1.4.16.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.yaoifanclub.png"1.4(21.4.16:;‚ÚõõÔÆ‹2Yaoi Fan Clubpt-BR"https://yaoifanclub.com0*‡
 Yomu MangÃ¡s+eu.kanade.tachiyomi.extension.pt.yomumangasù
 shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.yomumangas-v1.4.6.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.yomumangas.png"1.4(21.4.6:@Ö†Ûš£èÛYomu MangÃ¡spt-BR"https://global.yomumangas.com0*‹
 Yugen MangÃ¡s,eu.kanade.tachiyomi.extension.pt.yugenmangasü
@@ -2414,7 +2412,7 @@ phttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 AComics(eu.kanade.tachiyomi.extension.ru.acomicsò
 phttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ru.acomics-v1.4.8.apk~https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ru.acomics.png"1.4(21.4.8:-¬´˜ğÍÆ°AComicsru"https://acomics.ru0*ø
 	AllHentai*eu.kanade.tachiyomi.extension.ru.allhentaiø
-shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ru.allhentai-v1.4.66.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ru.allhentai.png"1.4(B21.4.66:5›«ã¡…ÕÂ	AllHentairu"https://20.allhen.online0*Û
+shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ru.allhentai-v1.4.67.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ru.allhentai.png"1.4(C21.4.67:5›«ã¡…ÕÂ	AllHentairu"https://20.allhen.online0*Û
 Com-X%eu.kanade.tachiyomi.extension.ru.comxí
 nhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ru.comx-v1.4.39.apk{https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ru.comx.png"1.4('21.4.39:,»İ˜ûâĞ•»Com-Xru"https://ru.com-x.life*Ö
 Desu%eu.kanade.tachiyomi.extension.ru.desuí
@@ -2443,19 +2441,19 @@ MangaPoiskru"https://mangapsk.ru0*ñ
 rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ru.mangashi-v1.4.52.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ru.mangashi.png"1.4(421.4.52:2şè’Ş¾ëŠš
 	Manga-shiru"https://manga-shi.org0*ï
 	MintManga*eu.kanade.tachiyomi.extension.ru.mintmangaø
-shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ru.mintmanga-v1.4.88.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ru.mintmanga.png"1.4(X21.4.88:,	MintMangaru"https://2.mintmanga.one0*æ
+shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ru.mintmanga-v1.4.90.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ru.mintmanga.png"1.4(Z21.4.90:,	MintMangaru"https://2.mintmanga.one0*æ
 NineGrid)eu.kanade.tachiyomi.extension.ru.ninegridô
 qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ru.ninegrid-v1.4.2.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ru.ninegrid.png"1.4(21.4.2:*©ÁÍˆË·ÃÒPNineGridru"https://9grid.cc*ñ
 	Nude-Moon)eu.kanade.tachiyomi.extension.ru.nudemoonõ
 rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ru.nudemoon-v1.4.29.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ru.nudemoon.png"1.4(21.4.29:2¼÷øÕùñÓÍX	Nude-Moonru"https://nude-moon.org0*é
 	ReadManga*eu.kanade.tachiyomi.extension.ru.readmangaø
-shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ru.readmanga-v1.4.90.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ru.readmanga.png"1.4(Z21.4.90:&	ReadMangaru"https://a.zazaza.me*Ù
+shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ru.readmanga-v1.4.92.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ru.readmanga.png"1.4(\21.4.92:&	ReadMangaru"https://a.zazaza.me*Ù
 RuMIX&eu.kanade.tachiyomi.extension.ru.rumixï
-ohttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ru.rumix-v1.4.43.apk|https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ru.rumix.png"1.4(+21.4.43:'»ºŠ¥æêÂ§\RuMIXru"https://rumix.me*ï
+ohttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ru.rumix-v1.4.44.apk|https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ru.rumix.png"1.4(,21.4.44:'»ºŠ¥æêÂ§\RuMIXru"https://rumix.me*ï
 SeiManga)eu.kanade.tachiyomi.extension.ru.seimangaõ
-rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ru.seimanga-v1.4.42.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ru.seimanga.png"1.4(*21.4.42:1Ïë°İÉ¾¨şWSeiMangaru"https://1.seimanga.me0*ö
+rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ru.seimanga-v1.4.44.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ru.seimanga.png"1.4(,21.4.44:1Ïë°İÉ¾¨şWSeiMangaru"https://1.seimanga.me0*ö
 	SelfManga*eu.kanade.tachiyomi.extension.ru.selfmangaø
-shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ru.selfmanga-v1.4.64.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ru.selfmanga.png"1.4(@21.4.64:3“ğÍËóŸ‹ÆH	SelfMangaru"https://1.selfmanga.live*û
+shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ru.selfmanga-v1.4.65.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ru.selfmanga.png"1.4(A21.4.65:3“ğÍËóŸ‹ÆH	SelfMangaru"https://1.selfmanga.live*û
 
 Senkognito+eu.kanade.tachiyomi.extension.ru.senkognitoú
 thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ru.senkognito-v1.4.13.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ru.senkognito.png"1.4(21.4.13:4·±èÚ¼ÉÙ¾t
@@ -2468,9 +2466,9 @@ rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 Tomilo-libru"https://tomilo-lib.ru0*ò
 	UniComics*eu.kanade.tachiyomi.extension.ru.unicomicsø
 shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ru.unicomics-v1.4.10.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ru.unicomics.png"1.4(
-21.4.10:/®ëÜç‰å‘™_	UniComicsru"https://unicomics.ru*á
+21.4.10:/®ëÜç‰å‘™_	UniComicsru"https://unicomics.ru*à
 Usagi&eu.kanade.tachiyomi.extension.ru.usagiï
-ohttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ru.usagi-v1.4.42.apk|https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ru.usagi.png"1.4(*21.4.42:/‹ÿˆä¢÷³–OUsagiru"https://web.usagi.one/0*†
+ohttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ru.usagi-v1.4.44.apk|https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ru.usagi.png"1.4(,21.4.44:.‹ÿˆä¢÷³–OUsagiru"https://web.usagi.one0*†
 YagamiProject.eu.kanade.tachiyomi.extension.ru.yagamiprojectÿ
 vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ru.yagamiproject-v1.4.6.apk„https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ru.yagamiproject.png"1.4(21.4.6:5…¹Õ±Â†‰áKYagamiProjectru"https://read.yagami.me*î
 YaoiChan)eu.kanade.tachiyomi.extension.ru.yaoichanõ
@@ -2537,7 +2535,7 @@ shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 	NTR-Manga)eu.kanade.tachiyomi.extension.th.ntrmangaõ
 rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-th.ntrmanga-v1.4.33.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.th.ntrmanga.png"1.4(!21.4.33:6‹•ãÑ°á¼	NTR-Mangath"https://www.ntr-manga.net0*ô
 OneManga)eu.kanade.tachiyomi.extension.th.onemangaõ
-rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-th.onemanga-v1.4.35.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.th.onemanga.png"1.4(#21.4.35:6£“ÁäÖÈû™	One-Mangath"https://mangablackcat.com0*ğ
+rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-th.onemanga-v1.4.36.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.th.onemanga.png"1.4($21.4.36:6£“ÁäÖÈû™	One-Mangath"https://mangablackcat.com0*ğ
 OreManga)eu.kanade.tachiyomi.extension.th.oremangaô
 qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-th.oremanga-v1.4.1.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.th.oremanga.png"1.4(21.4.1:4×ÍÕÒçûÌñOreMangath"https://www.oremanga.net0*ù
 	PopsManga*eu.kanade.tachiyomi.extension.th.popsmangaø
@@ -2559,7 +2557,7 @@ uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 ToomTam-Manga-eu.kanade.tachiyomi.extension.th.toomtammangaş
 vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-th.toomtammanga-v1.4.32.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.th.toomtammanga.png"1.4( 21.4.32::¥şóÚ˜á…¤NToomTam-Mangath"https://toomtam-manga.com0*
 Adonis Fansub-eu.kanade.tachiyomi.extension.tr.adonisfansubş
-vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.adonisfansub-v1.4.34.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.tr.adonisfansub.png"1.4("21.4.34:=™¨éÁê°³|Adonis Fansubtr"https://manga.adonisfansub.com*‡
+vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.adonisfansub-v1.4.35.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.tr.adonisfansub.png"1.4(#21.4.35:=™¨éÁê°³|Adonis Fansubtr"https://manga.adonisfansub.com*‡
 Afrodit Scans-eu.kanade.tachiyomi.extension.tr.afroditscansş
 vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.afroditscans-v1.4.36.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.tr.afroditscans.png"1.4($21.4.36:7âïä¢¼¶å“CAfrodit Scanstr"https://afroditscans.com*‡
 Alucard Scans-eu.kanade.tachiyomi.extension.tr.alucardscansş
@@ -2635,9 +2633,9 @@ shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 Mangitto)eu.kanade.tachiyomi.extension.tr.mangittoô
 qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.mangitto-v1.4.1.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.tr.mangitto.png"1.4(21.4.1:/ÊÅá–·Šòø>Mangittotr"https://mangtto.com0*€
 Merlin Scans,eu.kanade.tachiyomi.extension.tr.merlinscansü
-uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.merlinscans-v1.4.37.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.tr.merlinscans.png"1.4(%21.4.37:4‚Æà–ÓĞ†ãCMerlin Scanstr"https://merlintoon.com*¬
+uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.merlinscans-v1.4.38.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.tr.merlinscans.png"1.4(&21.4.38:4‚Æà–ÓĞ†ãCMerlin Scanstr"https://merlintoon.com*¬
 Mikrokosmos Fansub2eu.kanade.tachiyomi.extension.tr.mikrokosmosfansubˆ
-{https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.mikrokosmosfansub-v1.4.14.apkˆhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.tr.mikrokosmosfansub.png"1.4(21.4.14:HˆÓœŠòú™Mikrokosmos Fansubtr""https://mikrokosmosfb.blogspot.com0*î
+{https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.mikrokosmosfansub-v1.4.15.apkˆhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.tr.mikrokosmosfansub.png"1.4(21.4.15:HˆÓœŠòú™Mikrokosmos Fansubtr""https://mikrokosmosfb.blogspot.com0*î
 MilaSub(eu.kanade.tachiyomi.extension.tr.milasubó
 qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.milasub-v1.4.55.apk~https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.tr.milasub.png"1.4(721.4.55:4¶¿ñÑ›˜ôÜNMilaSubtr"https://www.millascan.com0*ø
 
@@ -2657,13 +2655,13 @@ phttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 Opiatoon)eu.kanade.tachiyomi.extension.tr.opiatoonõ
 rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.opiatoon-v1.4.56.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.tr.opiatoon.png"1.4(821.4.56:1¢Å‘êçºOpiatoontr"https://opiatoon.shop0*…
 Paradox Scans-eu.kanade.tachiyomi.extension.tr.paradoxscansı
-uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.paradoxscans-v1.4.5.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.tr.paradoxscans.png"1.4(21.4.5:7ó¯¢İ­ØÆã3Paradox Scanstr"https://paradoxscans.com*ù
+uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.paradoxscans-v1.4.6.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.tr.paradoxscans.png"1.4(21.4.6:7ó¯¢İ­ØÆã3Paradox Scanstr"https://paradoxscans.com*ù
 
 Pati Manga*eu.kanade.tachiyomi.extension.tr.patimangaø
 shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.patimanga-v1.4.32.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.tr.patimanga.png"1.4( 21.4.32:5Ñ”Ğˆ›å˜ÌU
 Pati Mangatr"https://www.patimanga.com*
 Ragnar Scans,eu.kanade.tachiyomi.extension.tr.ragnarscansü
-uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.ragnarscans-v1.4.49.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.tr.ragnarscans.png"1.4(121.4.49:5öŞÖÔ´Ä“èRagnar Scanstr"https://ragnarscans.com*˜
+uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.ragnarscans-v1.4.50.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.tr.ragnarscans.png"1.4(221.4.50:5öŞÖÔ´Ä“èRagnar Scanstr"https://ragnarscans.com*˜
 Raindrop Fansub/eu.kanade.tachiyomi.extension.tr.raindropfansub‚
 xhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.raindropfansub-v1.4.32.apk…https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.tr.raindropfansub.png"1.4( 21.4.32:@ßšÂ’´öæÕERaindrop Fansubtr"https://www.raindropteamfan.com*ü
 RÃ¼ya Manga*eu.kanade.tachiyomi.extension.tr.ruyamangaø
@@ -2671,11 +2669,11 @@ shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 Serein Scan+eu.kanade.tachiyomi.extension.tr.sereinscanú
 thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.sereinscan-v1.4.32.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.tr.sereinscan.png"1.4( 21.4.32:3ã¸¨ƒÜûõÕSerein Scantr"https://sereinscan.com*’
 Shadow Ã‡eviri-eu.kanade.tachiyomi.extension.tr.shadowceviriş
-vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.shadowceviri-v1.4.14.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.tr.shadowceviri.png"1.4(21.4.14:AĞƒƒ»“¢¼5Shadow Ã‡eviritr"!https://shadowceviri.blogspot.com*
+vhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.shadowceviri-v1.4.16.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.tr.shadowceviri.png"1.4(21.4.16:AĞƒƒ»“¢¼5Shadow Ã‡eviritr"!https://shadowceviri.blogspot.com*
 Shijie Scans,eu.kanade.tachiyomi.extension.tr.shijiescansü
-uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.shijiescans-v1.4.33.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.tr.shijiescans.png"1.4(!21.4.33:5‚ŠîµÕ¥·•Shijie Scanstr"https://shijiescans.com*ü
+uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.shijiescans-v1.4.33.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.tr.shijiescans.png"1.4(!21.4.33:5‚ŠîµÕ¥·•Shijie Scanstr"https://shijiescans.com*ş
 Siyah Melek+eu.kanade.tachiyomi.extension.tr.siyahmelekú
-thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.siyahmelek-v1.4.66.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.tr.siyahmelek.png"1.4(B21.4.66:4şÜ°Ãğ‰Öî3Siyah Melektr"https://siyahmelek.my0*ü
+thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.siyahmelek-v1.4.68.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.tr.siyahmelek.png"1.4(D21.4.68:6şÜ°Ãğ‰Öî3Siyah Melektr"https://siyahmelek.help0*ü
 Slept Manga+eu.kanade.tachiyomi.extension.tr.sleptmangaù
 shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.sleptmanga-v1.4.2.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.tr.sleptmanga.png"1.4(21.4.2:6ñÖßˆç­”¢(Slept Mangatr"https://sleptmanga.com.tr*ú
 
@@ -2697,7 +2695,7 @@ qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 Tortuga Ceviri.eu.kanade.tachiyomi.extension.tr.tortugaceviri€
 whttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.tortugaceviri-v1.4.54.apk„https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.tr.tortugaceviri.png"1.4(621.4.54:9¥í÷±ÍÚÄTortuga Ceviritr"https://tortugaceviri.com*ç
 Tr Manga(eu.kanade.tachiyomi.extension.tr.trmangaò
-phttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.trmanga-v1.4.2.apk~https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.tr.trmanga.png"1.4(21.4.2:.ÂŒè­’÷ã¸dTrMangatr"https://trmanga.com0*•
+phttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.trmanga-v1.4.3.apk~https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.tr.trmanga.png"1.4(21.4.3:.ÂŒè­’÷ã¸dTrMangatr"https://trmanga.com0*•
 TÃ¼rkÃ§e Manga Oku/eu.kanade.tachiyomi.extension.tr.turkcemangaoku‚
 xhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.turkcemangaoku-v1.4.53.apk…https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.tr.turkcemangaoku.png"1.4(521.4.53::ßæœ‰ŠëTÃ¼rkÃ§e Manga Okutr"https://trmangaoku.com*õ
 
@@ -2721,11 +2719,11 @@ HoneyManga+eu.kanade.tachiyomi.extension.uk.honeymangaù
 shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-uk.honeymanga-v1.4.8.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.uk.honeymanga.png"1.4(21.4.8:8ğˆèä €Ë³A
 HoneyMangauk"https://honey-manga.com.ua0*õ
 	MangaInUa*eu.kanade.tachiyomi.extension.uk.mangainuaø
-shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-uk.mangainua-v1.4.12.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.uk.mangainua.png"1.4(21.4.12:2¼¤ÛçÌæÆ¨gMANGA/in/UAuk"https://manga.in.ua0*İ
+shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-uk.mangainua-v1.4.13.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.uk.mangainua.png"1.4(21.4.13:2¼¤ÛçÌæÆ¨gMANGA/in/UAuk"https://manga.in.ua0*İ
 Zenko&eu.kanade.tachiyomi.extension.uk.zenkoî
 nhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-uk.zenko-v1.4.7.apk|https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.uk.zenko.png"1.4(21.4.7:-Â¯ÿÓ©×üuZenkouk"https://zenko.online0*ï
 Ariverse)eu.kanade.tachiyomi.extension.vi.ariverseõ
-rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-vi.ariverse-v1.4.52.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.vi.ariverse.png"1.4(421.4.52:1’ÊÊˆüÏì–>Ariversevi"https://www.arigl.xyz0*á
+rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-vi.ariverse-v1.4.53.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.vi.ariverse.png"1.4(521.4.53:1’ÊÊˆüÏì–>Ariversevi"https://www.arigl.xyz0*á
 CManga'eu.kanade.tachiyomi.extension.vi.cmangağ
 ohttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-vi.cmanga-v1.4.3.apk}https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.vi.cmanga.png"1.4(21.4.3:-Ù»’Ñ™À‘÷RCMangavi"https://cmangax17.com*–
 CuuTruyen (unoriginal)-eu.kanade.tachiyomi.extension.vi.cuutruyenmoeı
@@ -2806,7 +2804,7 @@ phttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 	SayHentai*eu.kanade.tachiyomi.extension.vi.sayhentaiø
 shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-vi.sayhentai-v1.4.23.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.vi.sayhentai.png"1.4(21.4.23:1©•’ØÄöÔ<	SayHentaivi"https://sayhentai.cx0*ó
 Seikowo(eu.kanade.tachiyomi.extension.vi.seikowoò
-phttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-vi.seikowo-v1.4.2.apk~https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.vi.seikowo.png"1.4(21.4.2:;½¬¡ø²¨*Seikowovi" https://seikowo-app.blogspot.com0*€
+phttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-vi.seikowo-v1.4.3.apk~https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.vi.seikowo.png"1.4(21.4.3:;½¬¡ø²¨*Seikowovi" https://seikowo-app.blogspot.com0*€
 SoaiCaComic,eu.kanade.tachiyomi.extension.vi.soaicacomicû
 thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-vi.soaicacomic-v1.4.3.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.vi.soaicacomic.png"1.4(21.4.3:7¤¨ Õ»ëÅ‰SoaiCaComicvi"https://soaicacomic2.top0*Š
 Team Lanh Lung-eu.kanade.tachiyomi.extension.vi.teamlanhlungş
@@ -2836,9 +2834,9 @@ rhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 
 TruyenTini+eu.kanade.tachiyomi.extension.vi.truyentiniú
 thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-vi.truyentini-v1.4.52.apkhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.vi.truyentini.png"1.4(421.4.52:4›¼µÄ€Æäál
-TruyenTinivi"https://truyentini.net0*¬
+TruyenTinivi"https://truyentini.net0*¥
 Truyen tranh dam my1eu.kanade.tachiyomi.extension.vi.truyentranhdammy†
-zhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-vi.truyentranhdammy-v1.4.55.apk‡https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.vi.truyentranhdammy.png"1.4(721.4.55:JØÃÖ¶»ˆ“ï4Truyá»‡n tranh Ä‘am má»¹vi"https://truyentranhdammyy.site0*‹
+zhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-vi.truyentranhdammy-v1.4.56.apk‡https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.vi.truyentranhdammy.png"1.4(821.4.56:CØÃÖ¶»ˆ“ï4Truyá»‡n tranh Ä‘am má»¹vi"https://meomeoteam.site0*‹
 TruyenTuoiTho.eu.kanade.tachiyomi.extension.vi.truyentuoitho€
 whttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-vi.truyentuoitho-v1.4.54.apk„https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.vi.truyentuoitho.png"1.4(621.4.54:8íÂÏëö¨ÉTruyenTuoiThovi"https://truyentuoitho.com*ó
 	TruyenTVN*eu.kanade.tachiyomi.extension.vi.truyentvn÷
@@ -2910,7 +2908,7 @@ uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 Komiic'eu.kanade.tachiyomi.extension.zh.komiicğ
 ohttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-zh.komiic-v1.4.8.apk}https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.zh.komiic.png"1.4(21.4.8:,¶½°ó¡ğÃ€Komiiczh"https://komiic.com0*“
 Kuaikanmanhua.eu.kanade.tachiyomi.extension.zh.kuaikanmanhua€
-whttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-zh.kuaikanmanhua-v1.4.12.apk„https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.zh.kuaikanmanhua.png"1.4(21.4.12:@Å‡ÙıÛ£¡´på¿«çœ‹æ¼«ç”»zh-Hans"https://www.kuaikanmanhua.com*“
+whttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-zh.kuaikanmanhua-v1.4.13.apk„https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.zh.kuaikanmanhua.png"1.4(21.4.13:@Å‡ÙıÛ£¡´på¿«çœ‹æ¼«ç”»zh-Hans"https://www.kuaikanmanhua.com*“
 Mangabz(eu.kanade.tachiyomi.extension.zh.mangabzó
 qhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-zh.mangabz-v1.4.14.apk~https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.zh.mangabz.png"1.4(21.4.14:YŒÂ¦˜ŒÙÄÒHMangabzzh"@https://mangabz.com#, https://xmanhua.com#, https://yymanhua.com*‚
 Manga Xiao Si,eu.kanade.tachiyomi.extension.zh.mangaxiaosiû
@@ -2950,7 +2948,7 @@ whttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 Terra Historicus0eu.kanade.tachiyomi.extension.zh.terrahistoricusƒ
 xhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-zh.terrahistoricus-v1.4.5.apk†https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.zh.terrahistoricus.png"1.4(21.4.5:=ŠÂ¢Â÷êĞ?æ³°æ‹‰è®°äº‹ç¤¾zh"https://comic.hypergryph.com*é
 Tongli'eu.kanade.tachiyomi.extension.zh.tongliğ
-ohttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-zh.tongli-v1.4.1.apk}https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.zh.tongli.png"1.4(21.4.1:5±¼¶ƒ»âÛàLæ±ç«‹zh"https://ebook.tongli.com.tw0*ô
+ohttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-zh.tongli-v1.4.2.apk}https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.zh.tongli.png"1.4(21.4.2:5±¼¶ƒ»âÛàLæ±ç«‹zh"https://ebook.tongli.com.tw0*ô
 Toptoon.net(eu.kanade.tachiyomi.extension.zh.toptoonò
 phttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-zh.toptoon-v1.4.1.apk~https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.zh.toptoon.png"1.4(21.4.1:8ÈÆ’›§¨Ü¨TOPTOONé ‚é€šzh"https://www.toptoon.net0*İ
 vomic&eu.kanade.tachiyomi.extension.zh.vomicî
