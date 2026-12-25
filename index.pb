@@ -407,9 +407,7 @@ Goon Scans*eu.kanade.tachiyomi.extension.ar.goonscansø
 shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.goonscans-v1.4.33.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.goonscans.png"1.4(!21.4.33:3©Ò¡¹ùÛ¨(
 Goon Scansar"https://goonscans.org0*
 Hentai Slayer-eu.kanade.tachiyomi.extension.ar.hentaislayerı
-uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.hentaislayer-v1.4.8.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.hentaislayer.png"1.4(21.4.8:AÆªß––É™Ù‡Ù†ØªØ§ÙŠ Ø³Ù„Ø§ÙŠØ±ar"https://hentaislayer.net0*à
-Hijala'eu.kanade.tachiyomi.extension.ar.hijalañ
-phttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.hijala-v1.4.35.apk}https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.hijala.png"1.4(#21.4.35:*‚öù·íØİHijalaar"https://hijala.com*ô
+uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.hentaislayer-v1.4.8.apkƒhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.hentaislayer.png"1.4(21.4.8:AÆªß––É™Ù‡Ù†ØªØ§ÙŠ Ø³Ù„Ø§ÙŠØ±ar"https://hentaislayer.net0*ô
 	HizoManga*eu.kanade.tachiyomi.extension.ar.hizomangaø
 shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.hizomanga-v1.4.53.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.hizomanga.png"1.4(521.4.53:1©ûš†ƒìü9
 Hizo Mangaar"https://hizomanga.net*¥
@@ -1143,11 +1141,7 @@ uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/ap
 Rinko Comics,eu.kanade.tachiyomi.extension.en.rinkocomicsû
 thttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.rinkocomics-v1.4.3.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.rinkocomics.png"1.4(21.4.3:5ø­‡Î‚´â›DRinko Comicsen"https://rinkocomics.com*ÿ
 RitharScans,eu.kanade.tachiyomi.extension.en.ritharscansü
-uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.ritharscans-v1.4.25.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.ritharscans.png"1.4(21.4.25:4çØƒúƒ‹rRitharScansen"https://ritharscans.com*ö
-
-Rizz Comic*eu.kanade.tachiyomi.extension.en.rizzcomicø
-shttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.rizzcomic-v1.4.45.apk€https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.rizzcomic.png"1.4(-21.4.45:2»ÿÂŒ“şâ¿*
-Rizz Comicen"https://rizzfables.com*®
+uhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.ritharscans-v1.4.25.apk‚https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.ritharscans.png"1.4(21.4.25:4çØƒúƒ‹rRitharScansen"https://ritharscans.com*®
 Rizz Comic (unoriginal)4eu.kanade.tachiyomi.extension.en.rizzcomicunoriginalŒ
 }https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.rizzcomicunoriginal-v1.4.34.apkŠhttps://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.rizzcomicunoriginal.png"1.4("21.4.34:?‹‚°ò²®”¸LRizz Comic (unoriginal)en"https://rizzfables.com*…
 RokariComics-eu.kanade.tachiyomi.extension.en.rokaricomicsş

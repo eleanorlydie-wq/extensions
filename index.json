@@ -7062,25 +7062,6 @@
       ]
     },
     {
-      "name": "Hijala",
-      "packageName": "eu.kanade.tachiyomi.extension.ar.hijala",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.hijala-v1.4.35.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.hijala.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 35,
-      "versionName": "1.4.35",
-      "sources": [
-        {
-          "id": "917436262447415426",
-          "name": "Hijala",
-          "language": "ar",
-          "homeUrl": "https://hijala.com"
-        }
-      ]
-    },
-    {
       "name": "HizoManga",
       "packageName": "eu.kanade.tachiyomi.extension.ar.hizomanga",
       "resources": {
@@ -13325,25 +13306,6 @@
           "name": "RitharScans",
           "language": "en",
           "homeUrl": "https://ritharscans.com"
-        }
-      ]
-    },
-    {
-      "name": "Rizz Comic",
-      "packageName": "eu.kanade.tachiyomi.extension.en.rizzcomic",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.rizzcomic-v1.4.45.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.rizzcomic.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 45,
-      "versionName": "1.4.45",
-      "sources": [
-        {
-          "id": "3062320139670175675",
-          "name": "Rizz Comic",
-          "language": "en",
-          "homeUrl": "https://rizzfables.com"
         }
       ]
     },
