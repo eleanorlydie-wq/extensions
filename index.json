@@ -8,26 +8,6 @@
   },
   "extensions": [
     {
-      "name": "AHottie",
-      "packageName": "eu.kanade.tachiyomi.extension.all.ahottie",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.ahottie-v1.4.3.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.ahottie.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 3,
-      "versionName": "1.4.3",
-      "sources": [
-        {
-          "id": "6289731484943315811",
-          "name": "AHottie",
-          "language": "all",
-          "homeUrl": "https://ahottie.top",
-          "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
-        }
-      ]
-    },
-    {
       "name": "Akuma",
       "packageName": "eu.kanade.tachiyomi.extension.all.akuma",
       "resources": {
@@ -736,18 +716,18 @@
       "name": "Coomer",
       "packageName": "eu.kanade.tachiyomi.extension.all.coomer",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.coomer-v1.4.28.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.coomer-v1.4.29.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.coomer.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 28,
-      "versionName": "1.4.28",
+      "versionCode": 29,
+      "versionName": "1.4.29",
       "sources": [
         {
           "id": "8715899195746116471",
           "name": "Coomer",
           "language": "all",
-          "homeUrl": "https://coomer.cr",
+          "homeUrl": "https://coomer.st",
           "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
         }
       ]
@@ -4579,12 +4559,12 @@
       "name": "MangaTaro",
       "packageName": "eu.kanade.tachiyomi.extension.all.mangataro",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.mangataro-v1.4.11.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.mangataro-v1.4.12.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.mangataro.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 11,
-      "versionName": "1.4.11",
+      "versionCode": 12,
+      "versionName": "1.4.12",
       "sources": [
         {
           "id": "8358097306709528603",
@@ -5999,26 +5979,6 @@
       ]
     },
     {
-      "name": "Playmate Hunter",
-      "packageName": "eu.kanade.tachiyomi.extension.all.playmatehunter",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-all.playmatehunter-v1.4.4.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.all.playmatehunter.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 4,
-      "versionName": "1.4.4",
-      "sources": [
-        {
-          "id": "1082062847119890629",
-          "name": "Playmate Hunter",
-          "language": "all",
-          "homeUrl": "https://pmatehunter.com",
-          "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
-        }
-      ]
-    },
-    {
       "name": "PornPics",
       "packageName": "eu.kanade.tachiyomi.extension.all.pornpics",
       "resources": {
@@ -7220,18 +7180,18 @@
       "name": "Mangalek",
       "packageName": "eu.kanade.tachiyomi.extension.ar.mangalek",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.mangalek-v1.4.63.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.mangalek-v1.4.64.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.mangalek.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 63,
-      "versionName": "1.4.63",
+      "versionCode": 64,
+      "versionName": "1.4.64",
       "sources": [
         {
           "id": "918460697583900080",
           "name": "\u0645\u0627\u0646\u062c\u0627 \u0644\u064a\u0643",
           "language": "ar",
-          "homeUrl": "https://mangalik.net#, https://lekmanga.net#, https://lekmanga.online#, https://like-manga.net#, https://lekmanga.site#, https://manga-leko.site"
+          "homeUrl": "https://mangaleknet.com#, https://lekmanga.online#, https://like-manga.net#, https://lekmanga.site#, https://manga-leko.site"
         }
       ]
     },
@@ -7469,18 +7429,18 @@
       "name": "Onma",
       "packageName": "eu.kanade.tachiyomi.extension.ar.onma",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.onma-v1.4.17.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ar.onma-v1.4.18.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ar.onma.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 17,
-      "versionName": "1.4.17",
+      "versionCode": 18,
+      "versionName": "1.4.18",
       "sources": [
         {
           "id": "335499577904379512",
           "name": "\u0645\u0627\u0646\u062c\u0627 \u0627\u0648\u0646 \u0644\u0627\u064a\u0646",
           "language": "ar",
-          "homeUrl": "https://onma.top"
+          "homeUrl": "https://www.onma.me"
         }
       ]
     },
@@ -8576,18 +8536,18 @@
       "name": "Comix",
       "packageName": "eu.kanade.tachiyomi.extension.en.comix",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.comix-v1.4.31.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.comix-v1.4.32.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.comix.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 31,
-      "versionName": "1.4.31",
+      "versionCode": 32,
+      "versionName": "1.4.32",
       "sources": [
         {
           "id": "7537715367149829912",
           "name": "Comix",
           "language": "en",
-          "homeUrl": "https://comix.to",
+          "homeUrl": "https://comix.li",
           "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
         }
       ]
@@ -8890,12 +8850,12 @@
       "name": "Drake Scans",
       "packageName": "eu.kanade.tachiyomi.extension.en.drakescans",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.drakescans-v1.4.49.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.drakescans-v1.4.50.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.drakescans.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 49,
-      "versionName": "1.4.49",
+      "versionCode": 50,
+      "versionName": "1.4.50",
       "sources": [
         {
           "id": "8284219650954312474",
@@ -8980,26 +8940,6 @@
           "name": "18 Porn Comic",
           "language": "en",
           "homeUrl": "https://18porncomic.com",
-          "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
-        }
-      ]
-    },
-    {
-      "name": "8Muses",
-      "packageName": "eu.kanade.tachiyomi.extension.en.eightmuses",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.eightmuses-v1.4.2.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.eightmuses.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 2,
-      "versionName": "1.4.2",
-      "sources": [
-        {
-          "id": "1802675169972965535",
-          "name": "8Muses",
-          "language": "en",
-          "homeUrl": "https://comics.8muses.com",
           "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
         }
       ]
@@ -9310,26 +9250,6 @@
           "name": "GalaxyDegenScans",
           "language": "en",
           "homeUrl": "https://gdscans.com",
-          "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
-        }
-      ]
-    },
-    {
-      "name": "Galaxy Manga",
-      "packageName": "eu.kanade.tachiyomi.extension.en.galaxymanga",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.galaxymanga-v1.4.32.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.galaxymanga.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 32,
-      "versionName": "1.4.32",
-      "sources": [
-        {
-          "id": "3084421114955435608",
-          "name": "Galaxy Manga",
-          "language": "en",
-          "homeUrl": "https://galaxymanga.io",
           "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
         }
       ]
@@ -9827,25 +9747,6 @@
       ]
     },
     {
-      "name": "Hijala Scans",
-      "packageName": "eu.kanade.tachiyomi.extension.en.hijalascans",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.hijalascans-v1.4.25.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.hijalascans.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 25,
-      "versionName": "1.4.25",
-      "sources": [
-        {
-          "id": "454381816904772144",
-          "name": "Hijala Scans",
-          "language": "en",
-          "homeUrl": "https://en-hijala.com"
-        }
-      ]
-    },
-    {
       "name": "Hiperdex",
       "packageName": "eu.kanade.tachiyomi.extension.en.hiperdex",
       "resources": {
@@ -10065,18 +9966,18 @@
       "name": "Jinmangas",
       "packageName": "eu.kanade.tachiyomi.extension.en.jinmangas",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.jinmangas-v1.4.53.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.jinmangas-v1.4.54.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.jinmangas.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 53,
-      "versionName": "1.4.53",
+      "versionCode": 54,
+      "versionName": "1.4.54",
       "sources": [
         {
           "id": "5727368826344311935",
           "name": "Jinmangas",
           "language": "en",
-          "homeUrl": "https://mangafree.info",
+          "homeUrl": "https://eggplants.net",
           "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
         }
       ]
@@ -10116,26 +10017,6 @@
           "name": "Kaizen Scan",
           "language": "en",
           "homeUrl": "https://kaizenscan.com",
-          "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
-        }
-      ]
-    },
-    {
-      "name": "KaliScan",
-      "packageName": "eu.kanade.tachiyomi.extension.en.kaliscancom",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.kaliscancom-v1.4.25.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.kaliscancom.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 25,
-      "versionName": "1.4.25",
-      "sources": [
-        {
-          "id": "7660637864742395387",
-          "name": "KaliScan",
-          "language": "en",
-          "homeUrl": "https://kaliscan.com",
           "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
         }
       ]
@@ -10319,12 +10200,12 @@
       "name": "K Manga",
       "packageName": "eu.kanade.tachiyomi.extension.en.kmanga",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.kmanga-v1.4.5.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.kmanga-v1.4.6.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.kmanga.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 5,
-      "versionName": "1.4.5",
+      "versionCode": 6,
+      "versionName": "1.4.6",
       "sources": [
         {
           "id": "8143442163119480220",
@@ -10437,12 +10318,12 @@
       "name": "Leslie&Victims",
       "packageName": "eu.kanade.tachiyomi.extension.en.leslievictims",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.leslievictims-v1.4.1.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.leslievictims-v1.4.2.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.leslievictims.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 1,
-      "versionName": "1.4.1",
+      "versionCode": 2,
+      "versionName": "1.4.2",
       "sources": [
         {
           "id": "1228130671216317629",
@@ -10468,45 +10349,6 @@
           "name": "LHTranslation",
           "language": "en",
           "homeUrl": "https://lhtranslation.net"
-        }
-      ]
-    },
-    {
-      "name": "LikeManga",
-      "packageName": "eu.kanade.tachiyomi.extension.en.likemanga",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.likemanga-v1.4.8.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.likemanga.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 8,
-      "versionName": "1.4.8",
-      "sources": [
-        {
-          "id": "6236979603959140497",
-          "name": "LikeManga",
-          "language": "en",
-          "homeUrl": "https://likemanga.ink"
-        }
-      ]
-    },
-    {
-      "name": "MangaYY",
-      "packageName": "eu.kanade.tachiyomi.extension.en.likemangain",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.likemangain-v1.4.53.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.likemangain.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 53,
-      "versionName": "1.4.53",
-      "sources": [
-        {
-          "id": "828698548689586603",
-          "name": "MangaYY",
-          "language": "en",
-          "homeUrl": "https://mangayy.org",
-          "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
         }
       ]
     },
@@ -10628,26 +10470,6 @@
       ]
     },
     {
-      "name": "LustToon",
-      "packageName": "eu.kanade.tachiyomi.extension.en.lusttoon",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.lusttoon-v1.4.2.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.lusttoon.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 2,
-      "versionName": "1.4.2",
-      "sources": [
-        {
-          "id": "5466172882050312169",
-          "name": "LustToon",
-          "language": "en",
-          "homeUrl": "https://lustoon.com",
-          "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
-        }
-      ]
-    },
-    {
       "name": "MadaraDex",
       "packageName": "eu.kanade.tachiyomi.extension.en.madaradex",
       "resources": {
@@ -10709,12 +10531,12 @@
       "name": "Magus Manga",
       "packageName": "eu.kanade.tachiyomi.extension.en.magusmanga",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.magusmanga-v1.4.71.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.magusmanga-v1.4.72.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.magusmanga.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 71,
-      "versionName": "1.4.71",
+      "versionCode": 72,
+      "versionName": "1.4.72",
       "sources": [
         {
           "id": "1589747287364201069",
@@ -11163,18 +10985,18 @@
       "name": "Mangafree",
       "packageName": "eu.kanade.tachiyomi.extension.en.mangafree",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.mangafree-v1.4.52.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.mangafree-v1.4.53.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.mangafree.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 52,
-      "versionName": "1.4.52",
+      "versionCode": 53,
+      "versionName": "1.4.53",
       "sources": [
         {
           "id": "3386549954655095711",
           "name": "Mangafree",
           "language": "en",
-          "homeUrl": "https://mangafree.info",
+          "homeUrl": "https://eggplants.net",
           "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
         }
       ]
@@ -11235,26 +11057,6 @@
           "name": "MangaGo.fun",
           "language": "en",
           "homeUrl": "https://www.mangago.zone"
-        }
-      ]
-    },
-    {
-      "name": "MangaHe",
-      "packageName": "eu.kanade.tachiyomi.extension.en.mangahe",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.mangahe-v1.4.52.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.mangahe.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 52,
-      "versionName": "1.4.52",
-      "sources": [
-        {
-          "id": "1406386535599331231",
-          "name": "MangaHe",
-          "language": "en",
-          "homeUrl": "https://mangahe.com",
-          "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
         }
       ]
     },
@@ -11335,25 +11137,6 @@
           "language": "en",
           "homeUrl": "https://mangahub.io",
           "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
-        }
-      ]
-    },
-    {
-      "name": "MangaKa",
-      "packageName": "eu.kanade.tachiyomi.extension.en.mangaka",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.mangaka-v1.4.53.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.mangaka.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 53,
-      "versionName": "1.4.53",
-      "sources": [
-        {
-          "id": "3253856465912445981",
-          "name": "MangaKa",
-          "language": "en",
-          "homeUrl": "https://mangaka.to"
         }
       ]
     },
@@ -11453,25 +11236,6 @@
           "language": "en",
           "homeUrl": "https://mangamaniacs.org",
           "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
-        }
-      ]
-    },
-    {
-      "name": "Manga Mirai",
-      "packageName": "eu.kanade.tachiyomi.extension.en.mangamirai",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.mangamirai-v1.4.1.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.mangamirai.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 1,
-      "versionName": "1.4.1",
-      "sources": [
-        {
-          "id": "3392354321117553495",
-          "name": "Manga Mirai",
-          "language": "en",
-          "homeUrl": "https://mangamirai.com"
         }
       ]
     },
@@ -11810,25 +11574,6 @@
       ]
     },
     {
-      "name": "Manga Trend",
-      "packageName": "eu.kanade.tachiyomi.extension.en.mangatrend",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.mangatrend-v1.4.32.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.mangatrend.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 32,
-      "versionName": "1.4.32",
-      "sources": [
-        {
-          "id": "1983630122600815139",
-          "name": "Manga Trend",
-          "language": "en",
-          "homeUrl": "https://mangatrend.org"
-        }
-      ]
-    },
-    {
       "name": "ManhuaFast",
       "packageName": "eu.kanade.tachiyomi.extension.en.manhuafast",
       "resources": {
@@ -12103,25 +11848,6 @@
       ]
     },
     {
-      "name": "ManhwaGet",
-      "packageName": "eu.kanade.tachiyomi.extension.en.manhwaget",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.manhwaget-v1.4.52.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.manhwaget.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 52,
-      "versionName": "1.4.52",
-      "sources": [
-        {
-          "id": "2979406394980750413",
-          "name": "ManhwaGet",
-          "language": "en",
-          "homeUrl": "https://manhwaget.com"
-        }
-      ]
-    },
-    {
       "name": "Manhwalike",
       "packageName": "eu.kanade.tachiyomi.extension.en.manhwalike",
       "resources": {
@@ -12138,25 +11864,6 @@
           "language": "en",
           "homeUrl": "https://manhwato.com",
           "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
-        }
-      ]
-    },
-    {
-      "name": "ManhwaNex",
-      "packageName": "eu.kanade.tachiyomi.extension.en.manhwanex",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.manhwanex-v1.4.52.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.manhwanex.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 52,
-      "versionName": "1.4.52",
-      "sources": [
-        {
-          "id": "3663840686576348637",
-          "name": "ManhwaNex",
-          "language": "en",
-          "homeUrl": "https://manhwanex.com"
         }
       ]
     },
@@ -12630,26 +12337,6 @@
           "name": "Ninekon",
           "language": "en",
           "homeUrl": "https://app.ninekon.com",
-          "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
-        }
-      ]
-    },
-    {
-      "name": "NixManga",
-      "packageName": "eu.kanade.tachiyomi.extension.en.nixmanga",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.nixmanga-v1.4.2.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.nixmanga.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 2,
-      "versionName": "1.4.2",
-      "sources": [
-        {
-          "id": "3470536709327419459",
-          "name": "NixManga",
-          "language": "en",
-          "homeUrl": "https://nixmanga.com",
           "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
         }
       ]
@@ -13221,25 +12908,6 @@
       ]
     },
     {
-      "name": "ReadAllComics",
-      "packageName": "eu.kanade.tachiyomi.extension.en.readallcomicscom",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.readallcomicscom-v1.4.8.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.readallcomicscom.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 8,
-      "versionName": "1.4.8",
-      "sources": [
-        {
-          "id": "58328287106519523",
-          "name": "ReadAllComics",
-          "language": "en",
-          "homeUrl": "https://readallcomics.com"
-        }
-      ]
-    },
-    {
       "name": "Read Attack on Titan Shingeki no Kyojin Manga",
       "packageName": "eu.kanade.tachiyomi.extension.en.readattackontitanshingekinokyojinmanga",
       "resources": {
@@ -13332,25 +13000,6 @@
           "language": "en",
           "homeUrl": "https://ww6.readchainsawman.com",
           "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
-        }
-      ]
-    },
-    {
-      "name": "ReadComicOnline",
-      "packageName": "eu.kanade.tachiyomi.extension.en.readcomiconline",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.readcomiconline-v1.4.43.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.readcomiconline.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 43,
-      "versionName": "1.4.43",
-      "sources": [
-        {
-          "id": "8061953015808280611",
-          "name": "ReadComicOnline",
-          "language": "en",
-          "homeUrl": "https://rcostation.xyz"
         }
       ]
     },
@@ -13645,12 +13294,12 @@
       "name": "Rinko Comics",
       "packageName": "eu.kanade.tachiyomi.extension.en.rinkocomics",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.rinkocomics-v1.4.2.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.rinkocomics-v1.4.3.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.rinkocomics.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 2,
-      "versionName": "1.4.2",
+      "versionCode": 3,
+      "versionName": "1.4.3",
       "sources": [
         {
           "id": "4915548839286527736",
@@ -13740,12 +13389,12 @@
       "name": "Rolia Scan",
       "packageName": "eu.kanade.tachiyomi.extension.en.roliascan",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.roliascan-v1.4.8.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.roliascan-v1.4.9.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.roliascan.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 8,
-      "versionName": "1.4.8",
+      "versionCode": 9,
+      "versionName": "1.4.9",
       "sources": [
         {
           "id": "3390167717659783669",
@@ -13953,18 +13602,18 @@
       "name": "Siren Scans",
       "packageName": "eu.kanade.tachiyomi.extension.en.sirenscans",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.sirenscans-v1.4.22.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.sirenscans-v1.4.23.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.sirenscans.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 22,
-      "versionName": "1.4.22",
+      "versionCode": 23,
+      "versionName": "1.4.23",
       "sources": [
         {
           "id": "5804710058654490234",
           "name": "Siren Scans",
           "language": "en",
-          "homeUrl": "https://sirenscans.org"
+          "homeUrl": "https://sirenscans.net"
         }
       ]
     },
@@ -13972,12 +13621,12 @@
       "name": "Sleepy Translations",
       "packageName": "eu.kanade.tachiyomi.extension.en.sleepytranslations",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.sleepytranslations-v1.4.54.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.sleepytranslations-v1.4.55.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.sleepytranslations.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 54,
-      "versionName": "1.4.54",
+      "versionCode": 55,
+      "versionName": "1.4.55",
       "sources": [
         {
           "id": "5756634909776784131",
@@ -14736,25 +14385,6 @@
       ]
     },
     {
-      "name": "WitchScans",
-      "packageName": "eu.kanade.tachiyomi.extension.en.witchscans",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.witchscans-v1.4.33.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.witchscans.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 33,
-      "versionName": "1.4.33",
-      "sources": [
-        {
-          "id": "8536147748985688790",
-          "name": "WitchScans",
-          "language": "en",
-          "homeUrl": "https://witchtoons.net"
-        }
-      ]
-    },
-    {
       "name": "WoopRead",
       "packageName": "eu.kanade.tachiyomi.extension.en.woopread",
       "resources": {
@@ -14890,26 +14520,6 @@
       ]
     },
     {
-      "name": "YaoiHot",
-      "packageName": "eu.kanade.tachiyomi.extension.en.yaoihot",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.yaoihot-v1.4.1.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.yaoihot.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 1,
-      "versionName": "1.4.1",
-      "sources": [
-        {
-          "id": "2792939609625225108",
-          "name": "YaoiHot",
-          "language": "en",
-          "homeUrl": "https://yaoihot.com",
-          "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
-        }
-      ]
-    },
-    {
       "name": "Yaoihub",
       "packageName": "eu.kanade.tachiyomi.extension.en.yaoihub",
       "resources": {
@@ -14946,25 +14556,6 @@
           "language": "en",
           "homeUrl": "https://yaoiscan.com",
           "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
-        }
-      ]
-    },
-    {
-      "name": "Yorai",
-      "packageName": "eu.kanade.tachiyomi.extension.en.yorai",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-en.yorai-v1.4.2.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.en.yorai.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 2,
-      "versionName": "1.4.2",
-      "sources": [
-        {
-          "id": "2467588305419524836",
-          "name": "Yorai",
-          "language": "en",
-          "homeUrl": "https://yorai.io"
         }
       ]
     },
@@ -15602,26 +15193,6 @@
       ]
     },
     {
-      "name": "Harem de Kira",
-      "packageName": "eu.kanade.tachiyomi.extension.es.haremdekira",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.haremdekira-v1.4.55.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.haremdekira.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 55,
-      "versionName": "1.4.55",
-      "sources": [
-        {
-          "id": "1480472727871484054",
-          "name": "Harem de Kira",
-          "language": "es",
-          "homeUrl": "https://kiraproject.lat",
-          "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
-        }
-      ]
-    },
-    {
       "name": "HeavenManga",
       "packageName": "eu.kanade.tachiyomi.extension.es.heavenmanga",
       "resources": {
@@ -15705,18 +15276,18 @@
       "name": "Ikigai Mangas",
       "packageName": "eu.kanade.tachiyomi.extension.es.ikigaimangas",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.ikigaimangas-v1.4.34.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.ikigaimangas-v1.4.35.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.ikigaimangas.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 34,
-      "versionName": "1.4.34",
+      "versionCode": 35,
+      "versionName": "1.4.35",
       "sources": [
         {
           "id": "3546919326830738510",
           "name": "Ikigai Mangas",
           "language": "es",
-          "homeUrl": "https://visorikigai.gettocaboca.com",
+          "homeUrl": "https://visualikigai.cmpunjabrashancard.pk",
           "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
         }
       ]
@@ -15738,25 +15309,6 @@
           "language": "es",
           "homeUrl": "https://ikuhentai.net",
           "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
-        }
-      ]
-    },
-    {
-      "name": "InfraFandub",
-      "packageName": "eu.kanade.tachiyomi.extension.es.infrafandub",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.infrafandub-v1.4.55.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.infrafandub.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 55,
-      "versionName": "1.4.55",
-      "sources": [
-        {
-          "id": "5594696691862732725",
-          "name": "InfraFandub",
-          "language": "es",
-          "homeUrl": "https://infrafandub.com"
         }
       ]
     },
@@ -15871,26 +15423,6 @@
           "name": "Kazoku Den",
           "language": "es",
           "homeUrl": "https://www.kazokuden.com"
-        }
-      ]
-    },
-    {
-      "name": "Koinobori Scan",
-      "packageName": "eu.kanade.tachiyomi.extension.es.koinoboriscan",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.koinoboriscan-v1.4.40.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.koinoboriscan.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 40,
-      "versionName": "1.4.40",
-      "sources": [
-        {
-          "id": "5873846881094044177",
-          "name": "Koinobori Scan",
-          "language": "es",
-          "homeUrl": "https://visorkoi.com",
-          "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
         }
       ]
     },
@@ -16192,25 +15724,6 @@
       ]
     },
     {
-      "name": "SamuraiScan",
-      "packageName": "eu.kanade.tachiyomi.extension.es.manhuaonline",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.manhuaonline-v1.4.69.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.manhuaonline.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 69,
-      "versionName": "1.4.69",
-      "sources": [
-        {
-          "id": "5713083996691468192",
-          "name": "SamuraiScan",
-          "language": "es",
-          "homeUrl": "https://samurai.j5z.xyz"
-        }
-      ]
-    },
-    {
       "name": "Manhwa-Latino",
       "packageName": "eu.kanade.tachiyomi.extension.es.manhwalatino",
       "resources": {
@@ -16468,12 +15981,12 @@
       "name": "Olympus Scanlation",
       "packageName": "eu.kanade.tachiyomi.extension.es.olympusscanlation",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.olympusscanlation-v1.4.20.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.olympusscanlation-v1.4.21.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.olympusscanlation.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 20,
-      "versionName": "1.4.20",
+      "versionCode": 21,
+      "versionName": "1.4.21",
       "sources": [
         {
           "id": "1596411039134168890",
@@ -16655,25 +16168,6 @@
           "name": "RichtoScan",
           "language": "es",
           "homeUrl": "https://r1.richtoon.top"
-        }
-      ]
-    },
-    {
-      "name": "SapphireScan",
-      "packageName": "eu.kanade.tachiyomi.extension.es.sapphirescan",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-es.sapphirescan-v1.4.54.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.es.sapphirescan.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 54,
-      "versionName": "1.4.54",
-      "sources": [
-        {
-          "id": "8955531858664387570",
-          "name": "SapphireScan",
-          "language": "es",
-          "homeUrl": "https://www.sapphirescan.com"
         }
       ]
     },
@@ -17119,26 +16613,6 @@
       ]
     },
     {
-      "name": "Harmony-Scan",
-      "packageName": "eu.kanade.tachiyomi.extension.fr.bananascan",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.bananascan-v1.4.53.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.bananascan.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 53,
-      "versionName": "1.4.53",
-      "sources": [
-        {
-          "id": "3121632933690925888",
-          "name": "Harmony-Scan",
-          "language": "fr",
-          "homeUrl": "https://harmony-scan.fr",
-          "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
-        }
-      ]
-    },
-    {
       "name": "BigSolo",
       "packageName": "eu.kanade.tachiyomi.extension.fr.bigsolo",
       "resources": {
@@ -17414,12 +16888,12 @@
       "name": "LanorTrad",
       "packageName": "eu.kanade.tachiyomi.extension.fr.lanortrad",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.lanortrad-v1.4.2.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.lanortrad-v1.4.3.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.lanortrad.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 2,
-      "versionName": "1.4.2",
+      "versionCode": 3,
+      "versionName": "1.4.3",
       "sources": [
         {
           "id": "6624592926208705847",
@@ -17626,18 +17100,18 @@
       "name": "Mangas-Origines.fr",
       "packageName": "eu.kanade.tachiyomi.extension.fr.mangasoriginesfr",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.mangasoriginesfr-v1.4.56.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-fr.mangasoriginesfr-v1.4.57.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.fr.mangasoriginesfr.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 56,
-      "versionName": "1.4.56",
+      "versionCode": 57,
+      "versionName": "1.4.57",
       "sources": [
         {
           "id": "4803238581797687746",
           "name": "Mangas-Origines.fr",
           "language": "fr",
-          "homeUrl": "https://mangas-origines.fr"
+          "homeUrl": "https://mangaskai.com"
         }
       ]
     },
@@ -18353,18 +17827,18 @@
       "name": "Izanami Scans",
       "packageName": "eu.kanade.tachiyomi.extension.id.izanamiscans",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.izanamiscans-v1.4.33.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.izanamiscans-v1.4.34.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.izanamiscans.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 33,
-      "versionName": "1.4.33",
+      "versionCode": 34,
+      "versionName": "1.4.34",
       "sources": [
         {
           "id": "831567442922111170",
           "name": "Izanami Scans",
           "language": "id",
-          "homeUrl": "https://izanamiscans.my.id"
+          "homeUrl": "https://asmori.my.id"
         }
       ]
     },
@@ -18450,12 +17924,12 @@
       "name": "VoraToon",
       "packageName": "eu.kanade.tachiyomi.extension.id.komikcast",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.komikcast-v1.4.81.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.komikcast-v1.4.82.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.komikcast.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 81,
-      "versionName": "1.4.81",
+      "versionCode": 82,
+      "versionName": "1.4.82",
       "sources": [
         {
           "id": "972717448578983812",
@@ -18666,12 +18140,12 @@
       "name": "Komiku.com",
       "packageName": "eu.kanade.tachiyomi.extension.id.komikucom",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.komikucom-v1.4.34.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.komikucom-v1.4.35.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.komikucom.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 34,
-      "versionName": "1.4.34",
+      "versionCode": 35,
+      "versionName": "1.4.35",
       "sources": [
         {
           "id": "8489420317813224728",
@@ -18717,25 +18191,6 @@
           "language": "id",
           "homeUrl": "https://kumapoi.info",
           "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
-        }
-      ]
-    },
-    {
-      "name": "Kuro Manga",
-      "packageName": "eu.kanade.tachiyomi.extension.id.kuromanga",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.kuromanga-v1.4.32.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.kuromanga.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 32,
-      "versionName": "1.4.32",
-      "sources": [
-        {
-          "id": "3545985978448263801",
-          "name": "Kuro Manga",
-          "language": "id",
-          "homeUrl": "https://kuromanga.me"
         }
       ]
     },
@@ -19205,26 +18660,6 @@
           "name": "Pornhwa18",
           "language": "id",
           "homeUrl": "https://pornhwa18.com",
-          "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
-        }
-      ]
-    },
-    {
-      "name": "Pramramadhan",
-      "packageName": "eu.kanade.tachiyomi.extension.id.pramramadhan",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-id.pramramadhan-v1.4.2.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.id.pramramadhan.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 2,
-      "versionName": "1.4.2",
-      "sources": [
-        {
-          "id": "637793516114361627",
-          "name": "Pramramadhan",
-          "language": "id",
-          "homeUrl": "https://01.pramramadhan.my.id",
           "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
         }
       ]
@@ -20104,12 +19539,12 @@
       "name": "COMIC FUZ",
       "packageName": "eu.kanade.tachiyomi.extension.ja.comicfuz",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ja.comicfuz-v1.4.3.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ja.comicfuz-v1.4.4.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ja.comicfuz.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 3,
-      "versionName": "1.4.3",
+      "versionCode": 4,
+      "versionName": "1.4.4",
       "sources": [
         {
           "id": "7341666123577520203",
@@ -20354,12 +19789,12 @@
       "name": "CyComi",
       "packageName": "eu.kanade.tachiyomi.extension.ja.cycomi",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ja.cycomi-v1.4.2.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ja.cycomi-v1.4.3.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ja.cycomi.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 2,
-      "versionName": "1.4.2",
+      "versionCode": 3,
+      "versionName": "1.4.3",
       "sources": [
         {
           "id": "8354556596244088751",
@@ -20419,18 +19854,18 @@
       "name": "Dokiraw",
       "packageName": "eu.kanade.tachiyomi.extension.ja.dokiraw",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ja.dokiraw-v1.4.7.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ja.dokiraw-v1.4.8.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ja.dokiraw.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 7,
-      "versionName": "1.4.7",
+      "versionCode": 8,
+      "versionName": "1.4.8",
       "sources": [
         {
           "id": "3967449247820755680",
           "name": "Dokiraw",
           "language": "ja",
-          "homeUrl": "https://dokiraw.cloud",
+          "homeUrl": "https://dokiraw.site",
           "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
         }
       ]
@@ -20824,26 +20259,6 @@
       ]
     },
     {
-      "name": "KL Raw",
-      "packageName": "eu.kanade.tachiyomi.extension.ja.klraw",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ja.klraw-v1.4.4.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ja.klraw.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 4,
-      "versionName": "1.4.4",
-      "sources": [
-        {
-          "id": "7433897302034602657",
-          "name": "KL Raw",
-          "language": "ja",
-          "homeUrl": "https://www.klraw.info",
-          "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
-        }
-      ]
-    },
-    {
       "name": "Klto9",
       "packageName": "eu.kanade.tachiyomi.extension.ja.klto9",
       "resources": {
@@ -20946,12 +20361,12 @@
       "name": "Magazine Pocket",
       "packageName": "eu.kanade.tachiyomi.extension.ja.magazinepocket",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ja.magazinepocket-v1.4.12.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ja.magazinepocket-v1.4.13.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ja.magazinepocket.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 12,
-      "versionName": "1.4.12",
+      "versionCode": 13,
+      "versionName": "1.4.13",
       "sources": [
         {
           "id": "583369548372015159",
@@ -21255,12 +20670,12 @@
       "name": "Manga Toshokan Z",
       "packageName": "eu.kanade.tachiyomi.extension.ja.mangatoshokanz",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ja.mangatoshokanz-v1.4.1.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ja.mangatoshokanz-v1.4.2.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ja.mangatoshokanz.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 1,
-      "versionName": "1.4.1",
+      "versionCode": 2,
+      "versionName": "1.4.2",
       "sources": [
         {
           "id": "7564150377964448106",
@@ -21489,18 +20904,18 @@
       "name": "Raw18",
       "packageName": "eu.kanade.tachiyomi.extension.ja.raw18",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ja.raw18-v1.4.13.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ja.raw18-v1.4.14.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ja.raw18.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 13,
-      "versionName": "1.4.13",
+      "versionCode": 14,
+      "versionName": "1.4.14",
       "sources": [
         {
           "id": "2238636513447052332",
           "name": "Raw18",
           "language": "ja",
-          "homeUrl": "https://raw18.tax",
+          "homeUrl": "https://raw18.moe",
           "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
         }
       ]
@@ -21747,12 +21162,12 @@
       "name": "Sokuyomi",
       "packageName": "eu.kanade.tachiyomi.extension.ja.sokuyomi",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ja.sokuyomi-v1.4.2.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ja.sokuyomi-v1.4.3.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ja.sokuyomi.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 2,
-      "versionName": "1.4.2",
+      "versionCode": 3,
+      "versionName": "1.4.3",
       "sources": [
         {
           "id": "3115293328774708452",
@@ -22287,12 +21702,12 @@
       "name": "Argos Comics",
       "packageName": "eu.kanade.tachiyomi.extension.pt.argoscomics",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.argoscomics-v1.4.55.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.argoscomics-v1.4.56.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.argoscomics.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 55,
-      "versionName": "1.4.55",
+      "versionCode": 56,
+      "versionName": "1.4.56",
       "sources": [
         {
           "id": "2731562656488805764",
@@ -22541,12 +21956,12 @@
       "name": "Ego Toons",
       "packageName": "eu.kanade.tachiyomi.extension.pt.egotoons",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.egotoons-v1.4.9.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.egotoons-v1.4.10.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.egotoons.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 9,
-      "versionName": "1.4.9",
+      "versionCode": 10,
+      "versionName": "1.4.10",
       "sources": [
         {
           "id": "4749792168996703143",
@@ -22621,12 +22036,12 @@
       "name": "Fenix Project",
       "packageName": "eu.kanade.tachiyomi.extension.pt.fenixproject",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.fenixproject-v1.4.57.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.fenixproject-v1.4.58.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.fenixproject.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 57,
-      "versionName": "1.4.57",
+      "versionCode": 58,
+      "versionName": "1.4.58",
       "sources": [
         {
           "id": "8852449878379679769",
@@ -22641,18 +22056,18 @@
       "name": "Fleur Blanche",
       "packageName": "eu.kanade.tachiyomi.extension.pt.fleurblanche",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.fleurblanche-v1.4.57.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.fleurblanche-v1.4.58.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.fleurblanche.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 57,
-      "versionName": "1.4.57",
+      "versionCode": 58,
+      "versionName": "1.4.58",
       "sources": [
         {
           "id": "2748000026130339026",
           "name": "Fleur Blanche",
           "language": "pt-BR",
-          "homeUrl": "https://fbsquadx.com",
+          "homeUrl": "https://squadxfbs.com",
           "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
         }
       ]
@@ -23464,26 +22879,6 @@
       ]
     },
     {
-      "name": "Osaka Scan",
-      "packageName": "eu.kanade.tachiyomi.extension.pt.osakascan",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.osakascan-v1.4.16.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.osakascan.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 16,
-      "versionName": "1.4.16",
-      "sources": [
-        {
-          "id": "4861854418326997963",
-          "name": "Osaka Scan",
-          "language": "pt-BR",
-          "homeUrl": "https://www.osakascan.com",
-          "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
-        }
-      ]
-    },
-    {
       "name": "Pink Rosa",
       "packageName": "eu.kanade.tachiyomi.extension.pt.pinkrosa",
       "resources": {
@@ -23776,35 +23171,15 @@
       ]
     },
     {
-      "name": "Starlight Scan",
-      "packageName": "eu.kanade.tachiyomi.extension.pt.starlightscan",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.starlightscan-v1.4.33.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.starlightscan.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 33,
-      "versionName": "1.4.33",
-      "sources": [
-        {
-          "id": "7977736050206547443",
-          "name": "Starlight Scan",
-          "language": "pt-BR",
-          "homeUrl": "https://starligthscan.com",
-          "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
-        }
-      ]
-    },
-    {
       "name": "TaimuMangas",
       "packageName": "eu.kanade.tachiyomi.extension.pt.taimumangas",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.taimumangas-v1.4.2.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.taimumangas-v1.4.3.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.taimumangas.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 2,
-      "versionName": "1.4.2",
+      "versionCode": 3,
+      "versionName": "1.4.3",
       "sources": [
         {
           "id": "8914871231496469978",
@@ -24014,25 +23389,6 @@
       ]
     },
     {
-      "name": "Wolftoon",
-      "packageName": "eu.kanade.tachiyomi.extension.pt.wolftoon",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.wolftoon-v1.4.4.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.wolftoon.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 4,
-      "versionName": "1.4.4",
-      "sources": [
-        {
-          "id": "2666797837434784507",
-          "name": "Wolftoon",
-          "language": "pt-BR",
-          "homeUrl": "https://wolftoon.lovable.app"
-        }
-      ]
-    },
-    {
       "name": "XXX Yaoi",
       "packageName": "eu.kanade.tachiyomi.extension.pt.xxxyaoi",
       "resources": {
@@ -24096,12 +23452,12 @@
       "name": "Yugen Mang\u00e1s",
       "packageName": "eu.kanade.tachiyomi.extension.pt.yugenmangas",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.yugenmangas-v1.4.53.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-pt.yugenmangas-v1.4.54.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.pt.yugenmangas.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 53,
-      "versionName": "1.4.53",
+      "versionCode": 54,
+      "versionName": "1.4.54",
       "sources": [
         {
           "id": "4665577091907712096",
@@ -24214,12 +23570,12 @@
       "name": "Desu",
       "packageName": "eu.kanade.tachiyomi.extension.ru.desu",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ru.desu-v1.4.33.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-ru.desu-v1.4.34.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.ru.desu.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 33,
-      "versionName": "1.4.33",
+      "versionCode": 34,
+      "versionName": "1.4.34",
       "sources": [
         {
           "id": "6684416167758830305",
@@ -24941,26 +24297,6 @@
       ]
     },
     {
-      "name": "Makimaaaaa",
-      "packageName": "eu.kanade.tachiyomi.extension.th.makimaaaaa",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-th.makimaaaaa-v1.4.32.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.th.makimaaaaa.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 32,
-      "versionName": "1.4.32",
-      "sources": [
-        {
-          "id": "6102454165244031412",
-          "name": "Makimaaaaa",
-          "language": "th",
-          "homeUrl": "https://makimaaaaa.com",
-          "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
-        }
-      ]
-    },
-    {
       "name": "Manga168",
       "packageName": "eu.kanade.tachiyomi.extension.th.manga168",
       "resources": {
@@ -25551,26 +24887,6 @@
       ]
     },
     {
-      "name": "Domal Fansub",
-      "packageName": "eu.kanade.tachiyomi.extension.tr.domalfansub",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.domalfansub-v1.4.56.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.tr.domalfansub.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 56,
-      "versionName": "1.4.56",
-      "sources": [
-        {
-          "id": "1807480150517467938",
-          "name": "Domal Fansub",
-          "language": "tr",
-          "homeUrl": "https://dom4lfansub.online",
-          "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
-        }
-      ]
-    },
-    {
       "name": "Elder Manga",
       "packageName": "eu.kanade.tachiyomi.extension.tr.eldermanga",
       "resources": {
@@ -25643,25 +24959,6 @@
           "name": "Gaiatoon",
           "language": "tr",
           "homeUrl": "https://gaiatoon.com"
-        }
-      ]
-    },
-    {
-      "name": "Garcia Manga",
-      "packageName": "eu.kanade.tachiyomi.extension.tr.garciamanga",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.garciamanga-v1.4.52.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.tr.garciamanga.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 52,
-      "versionName": "1.4.52",
-      "sources": [
-        {
-          "id": "4962507861930922611",
-          "name": "Garcia Manga",
-          "language": "tr",
-          "homeUrl": "https://garciamanga.com"
         }
       ]
     },
@@ -25806,18 +25103,18 @@
       "name": "Lavinia Fansub",
       "packageName": "eu.kanade.tachiyomi.extension.tr.laviniafansub",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.laviniafansub-v1.4.58.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.laviniafansub-v1.4.59.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.tr.laviniafansub.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 58,
-      "versionName": "1.4.58",
+      "versionCode": 59,
+      "versionName": "1.4.59",
       "sources": [
         {
           "id": "3269982329415083765",
           "name": "Lavinia Fansub",
           "language": "tr",
-          "homeUrl": "https://laviniafansub.shop",
+          "homeUrl": "https://laviniafansub.my",
           "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
         }
       ]
@@ -25923,12 +25220,12 @@
       "name": "Manga Bah\u00e7esi",
       "packageName": "eu.kanade.tachiyomi.extension.tr.mangaship",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.mangaship-v1.4.4.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.mangaship-v1.4.5.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.tr.mangaship.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 4,
-      "versionName": "1.4.4",
+      "versionCode": 5,
+      "versionName": "1.4.5",
       "sources": [
         {
           "id": "7110025728969951060",
@@ -26216,18 +25513,18 @@
       "name": "OkuToon",
       "packageName": "eu.kanade.tachiyomi.extension.tr.okutoon",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.okutoon-v1.4.1.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.okutoon-v1.4.2.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.tr.okutoon.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 1,
-      "versionName": "1.4.1",
+      "versionCode": 2,
+      "versionName": "1.4.2",
       "sources": [
         {
           "id": "6023377011056301844",
           "name": "OkuToon",
           "language": "tr",
-          "homeUrl": "https://okutoon.com",
+          "homeUrl": "https://okutoon.net",
           "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
         }
       ]
@@ -26672,26 +25969,6 @@
           "name": "Yaoi Flix",
           "language": "tr",
           "homeUrl": "https://yaoiflix.fit",
-          "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
-        }
-      ]
-    },
-    {
-      "name": "Yaoi Manga Oku",
-      "packageName": "eu.kanade.tachiyomi.extension.tr.yaoimangaoku",
-      "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-tr.yaoimangaoku-v1.4.53.apk",
-        "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.tr.yaoimangaoku.png"
-      },
-      "extensionLib": "1.4",
-      "versionCode": 53,
-      "versionName": "1.4.53",
-      "sources": [
-        {
-          "id": "4161874521076039470",
-          "name": "Yaoi Manga Oku",
-          "language": "tr",
-          "homeUrl": "https://yaoimangaoku.net",
           "contentRating": "CONTENT_RATING_PORNOGRAPHIC"
         }
       ]
@@ -28154,12 +27431,12 @@
       "name": "Creative Comic Collection",
       "packageName": "eu.kanade.tachiyomi.extension.zh.creativecomic",
       "resources": {
-        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-zh.creativecomic-v1.4.2.apk",
+        "apkUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/apk/tachiyomi-zh.creativecomic-v1.4.3.apk",
         "iconUrl": "https://raw.githubusercontent.com/eleanorlydie-wq/extensions/refs/heads/repo/icon/eu.kanade.tachiyomi.extension.zh.creativecomic.png"
       },
       "extensionLib": "1.4",
-      "versionCode": 2,
-      "versionName": "1.4.2",
+      "versionCode": 3,
+      "versionName": "1.4.3",
       "sources": [
         {
           "id": "8346821279138091413",
